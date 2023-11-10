@@ -85,3 +85,17 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 「ひたすら自分の好きな曲を好きなように歌って布教をしていく会」というコンセプトのもと、2017年から二年おきにカバーライブベント『雨宮天 音楽で彩るリサイタル』を開催している。また、2021年10月6日には自身が好む歌謡曲の中から収録曲を厳選した初のカバーアルバム「COVERS -Sora Amamiya favorite songs-」をリリースした[[55]](https://ja.wikipedia.org/wiki/%E9%9B%A8%E5%AE%AE%E5%A4%A9#cite_note-55)[[56]](https://ja.wikipedia.org/wiki/%E9%9B%A8%E5%AE%AE%E5%A4%A9#cite_note-56)。
 
 2023年3月22日に「歌謡曲」をテーマとしたEPシングル「雨宮天作品集１-導火線-」をリリース。歌謡曲にボカロジャズの要素を取り入れた「TRIGGER」や演歌曲「初紅葉」などを含む収録全5曲を雨宮自身が作詞・作曲している。制作にあたり、雨宮は「そもそも歌謡曲って何だろう？」と最初はすごく悩んだことを明かしつつ[[57]](https://ja.wikipedia.org/wiki/%E9%9B%A8%E5%AE%AE%E5%A4%A9#cite_note-57)、様々な歌謡曲を聴く中で「やっぱり私が好きなのは歌謡曲が持つ哀愁なんだな」と感じられたことを明かしており、自身の楽曲制作においても「哀愁を大事にしていきたい」と語っている[[58]](https://ja.wikipedia.org/wiki/%E9%9B%A8%E5%AE%AE%E5%A4%A9#cite_note-58)。
+
+
+***
+## 出演
+太字はメインキャラクター。
+
+[（詳細は担当キャラクター集計 参照）](https://docs.google.com/spreadsheets/d/e/2PACX-1vTj_nkGtkunZikqEDeR9YkHByNlbrv_fFYnCBJKjh66w_aiJV5MVMCTRDd6vn76g_5V0gihHFnd6p9o/pubhtml?gid=1172259098&single=true)
+
+
+### テレビアニメ
+**2012年**
+* 新世界より（美鈴）
+* となりの怪物くん（女生徒E）
+* アイカツ!（[久世若葉](https://neoapo.com/characters/21543)、[早瀬小夏](https://neoapo.com/characters/21547)、[中山ユナ](https://neoapo.com/characters/21540)）
