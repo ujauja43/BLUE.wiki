@@ -1,11 +1,13 @@
 Welcome to the BLUE wiki!
 
-## [非公式wiki](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9D%9E%E5%85%AC%E5%BC%8Fwiki)
+### [非公式wiki](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9D%9E%E5%85%AC%E5%BC%8Fwiki)
 このページは、声優・雨宮天さんの活動をまとめる非公式ウィキです。Wikipediaも都度更新していますが、Wikipediaは編集者間で取り決められるプロジェクトのルール上、一部記事ページへの掲載対象とならないお仕事があります。そのため、情報が記事ページから抜け落ちてしまっている現状です。それらのお仕事情報を補完することや、よりファンサイト的に情報を整理することが本非公式wiki作成の目的です。
 （主に「ドラマCD」、「ナレーション」や「PV」項目が該当します）
-##  [雨宮天さん 声優活動集計](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9B%A8%E5%AE%AE%E5%A4%A9%E3%81%95%E3%82%93-%E5%A3%B0%E5%84%AA%E6%B4%BB%E5%8B%95%E9%9B%86%E8%A8%88)
+###  [雨宮天さん 声優活動集計](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9B%A8%E5%AE%AE%E5%A4%A9%E3%81%95%E3%82%93-%E5%A3%B0%E5%84%AA%E6%B4%BB%E5%8B%95%E9%9B%86%E8%A8%88)
 ・担当キャラクター集計
 
 ・歌唱キャラクターソング集計
 
 ・作品共演者集計
+
+### [ライブ、イベント感想ブログ（うじゃの遺言帳）](﻿https://ujauja43.jimdo.com/)
