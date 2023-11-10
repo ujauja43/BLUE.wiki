@@ -1,4 +1,4 @@
-Welcome to the BLUE wiki!
+**Welcome to the BLUE wiki!**
 
 声優の雨宮天さんを応援する中でまとめたことなどを公開している、ファンサイト的な何かです。
 
