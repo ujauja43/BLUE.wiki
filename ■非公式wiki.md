@@ -13,9 +13,7 @@ Wikipedia contributors, "雨宮天," Wikipedia
 https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=96765620
 (accessed September 1, 2023).
 
-[○非公式ウィキ更新履歴](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9D%9E%E5%85%AC%E5%BC%8F%E3%82%A6%E3%82%A3%E3%82%AD/_history)
-
-`（最終更新日：10/10 チートス アニメーションCM）
+[■非公式ウィキ更新履歴](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9D%9E%E5%85%AC%E5%BC%8F%E3%82%A6%E3%82%A3%E3%82%AD/_history)
 
 ***
 # 雨宮天
@@ -99,3 +97,13 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 新世界より（美鈴）
 * となりの怪物くん（女生徒E）
 * アイカツ!（[久世若葉](https://neoapo.com/characters/21543)、[早瀬小夏](https://neoapo.com/characters/21547)、[中山ユナ](https://neoapo.com/characters/21540)）
+
+**2013年**
+* ジュエルペット ハッピネス（女生徒）
+* とある科学の超電磁砲S（女の子）
+* 銀河機攻隊 マジェスティックプリンス（[ロナ](https://mjp-ps.jp/mjp/character/index4.html)）
+* 銀の匙 Silver Spoon（女子生徒B）
+* 超次元ゲイム ネプテューヌ THE ANIMATION（国民B）
+* ガイストクラッシャー（[緑ヒスイ](https://www.tv-tokyo.co.jp/anime/gaist/chara/index.html#chara8)）
+* 世界でいちばん強くなりたい!（[早瀬愛華](https://www.sekatsuyo.com/character-aika/)）
+* ログ・ホライズン（[リリアナ](https://neoapo.com/characters/24680)、オペレーター3）
