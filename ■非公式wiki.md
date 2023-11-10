@@ -117,5 +117,5 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 東京喰種トーキョーグール（**[霧嶋董香](https://www.marv.jp/special/tokyoghoul/first/chara_02.html)**、ヘタレ）
 * アルドノア・ゼロ（**[アセイラム・ヴァース・アリューシア](https://youtu.be/vKtQnRntDA4)**）
 * アカメが斬る！（**[アカメ](https://www.youtube.com/watch?v=iOle_TmHE_A)**）
-* 七つの大罪（[エリザベス](https://www.youtube.com/watch?v=qj93NtDHxyw&ab_channel=%E3%82%A2%E3%83%8B%E3%83%97%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）
+* 七つの大罪（**[エリザベス](https://www.youtube.com/watch?v=qj93NtDHxyw&ab_channel=%E3%82%A2%E3%83%8B%E3%83%97%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)**）
 * 魔弾の王と戦姫（少女）
