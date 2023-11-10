@@ -1,4 +1,5 @@
 Welcome to the BLUE wiki!
+
 声優の雨宮天さんを応援する中でまとめたことなどを公開している、ファンサイト的な何かです。
 
 ### [非公式wiki](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9D%9E%E5%85%AC%E5%BC%8Fwiki)
