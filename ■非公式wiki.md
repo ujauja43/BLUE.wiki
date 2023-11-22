@@ -87,35 +87,43 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 ***
 ## 出演
-太字はメインキャラクター。
+太字はシリーズ1作目。分割2クールは1クール目にて記載（2クール目は記載しない）
 
 [（詳細は担当キャラクター集計 参照）](https://docs.google.com/spreadsheets/d/e/2PACX-1vTj_nkGtkunZikqEDeR9YkHByNlbrv_fFYnCBJKjh66w_aiJV5MVMCTRDd6vn76g_5V0gihHFnd6p9o/pubhtml?gid=1172259098&single=true)
 
 
 ### テレビアニメ
 **2012年**
-* 新世界より（美鈴）
-* となりの怪物くん（女生徒E）
-* アイカツ!（[久世若葉](https://neoapo.com/characters/21543)、[早瀬小夏](https://neoapo.com/characters/21547)、[中山ユナ](https://neoapo.com/characters/21540)）
+* **新世界より（美鈴）**
+* **となりの怪物くん（女生徒E）**
+* **アイカツ!（[久世若葉](https://neoapo.com/characters/21543)、[早瀬小夏](https://neoapo.com/characters/21547)、[中山ユナ](https://neoapo.com/characters/21540)）**
 
 **2013年**
-* ジュエルペット ハッピネス（女生徒）
-* とある科学の超電磁砲S（女の子）
-* 銀河機攻隊 マジェスティックプリンス（[ロナ](https://mjp-ps.jp/mjp/character/index4.html)）
-* 銀の匙 Silver Spoon（女子生徒B）
-* 超次元ゲイム ネプテューヌ THE ANIMATION（国民B）
-* ガイストクラッシャー（[緑ヒスイ](https://www.tv-tokyo.co.jp/anime/gaist/chara/index.html#chara8)）
-* 世界でいちばん強くなりたい!（[早瀬愛華](https://www.sekatsuyo.com/character-aika/)）
-* ログ・ホライズン（[リリアナ](https://neoapo.com/characters/24680)、オペレーター3）
+* **ジュエルペット ハッピネス（女生徒）**
+* **とある科学の超電磁砲S（女の子）**
+* **銀河機攻隊 マジェスティックプリンス（[ロナ](https://mjp-ps.jp/mjp/character/index4.html)）**
+* **銀の匙 Silver Spoon（女子生徒B）**
+* **超次元ゲイム ネプテューヌ THE ANIMATION（国民B）**
+* **ガイストクラッシャー（[緑ヒスイ](https://www.tv-tokyo.co.jp/anime/gaist/chara/index.html#chara8)）**
+* **世界でいちばん強くなりたい!（[早瀬愛華](https://www.sekatsuyo.com/character-aika/)）**
+* **ログ・ホライズン（[リリアナ](https://neoapo.com/characters/24680)、オペレーター3）**
 
 **2014年**
-* ノブナガ・ザ・フール（オペB）
-* ブレイドアンドソウル（**[ジン・ハズキ](https://youtu.be/U14UqF39I0o)**）
-* 一週間フレンズ。（**[藤宮香織](https://www.youtube.com/watch?v=TZvQtV2ijHM)**）
-* 魔法科高校の劣等生（**[光井ほのか](https://x.com/mahouka_rm/status/1527212472184315904?s=20)**）
-* ラブライブ！（1年生A、クラスメート）
-* 東京喰種トーキョーグール（**[霧嶋董香](https://www.marv.jp/special/tokyoghoul/first/chara_02.html)**、ヘタレ）
-* アルドノア・ゼロ（**[アセイラム・ヴァース・アリューシア](https://youtu.be/vKtQnRntDA4)**）
-* アカメが斬る！（**[アカメ](https://www.youtube.com/watch?v=iOle_TmHE_A)**）
-* 七つの大罪（**[エリザベス](https://www.youtube.com/watch?v=qj93NtDHxyw&ab_channel=%E3%82%A2%E3%83%8B%E3%83%97%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)**）
-* 魔弾の王と戦姫（少女）
+* **ノブナガ・ザ・フール（オペB）**
+* **ブレイドアンドソウル（[ジン・ハズキ](https://youtu.be/U14UqF39I0o)）**
+* **一週間フレンズ。（[藤宮香織](https://www.youtube.com/watch?v=TZvQtV2ijHM)）**
+* **魔法科高校の劣等生（[光井ほのか](https://x.com/mahouka_rm/status/1527212472184315904?s=20)）**
+* **ラブライブ！（1年生A、クラスメート）**
+* **東京喰種トーキョーグール（[霧嶋董香](https://www.marv.jp/special/tokyoghoul/first/chara_02.html)、ヘタレ）**
+* **アルドノア・ゼロ（[アセイラム・ヴァース・アリューシア](https://youtu.be/vKtQnRntDA4)）**
+* **アカメが斬る！（[アカメ](https://www.youtube.com/watch?v=iOle_TmHE_A)）**
+* **七つの大罪（[エリザベス](https://www.youtube.com/watch?v=qj93NtDHxyw&ab_channel=%E3%82%A2%E3%83%8B%E3%83%97%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）**
+* **魔弾の王と戦姫（少女）**
+
+**2015年**
+* 東京喰種トーキョーグール √A（霧嶋董香）
+* **電波教師（[叶美奈子](https://www.ytv.co.jp/denpa/character/index.html)）**
+* **プラスティック・メモリーズ（[アイラ](https://www.youtube.com/watch?v=sdpoGkl9XTc&ab_channel=%E3%82%A2%E3%83%8B%E3%83%97%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）**
+* **パンチライン（[成木野みかたん](https://www.youtube.com/watch?v=OlGBUDRPqjI&ab_channel=%E3%80%90%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93%E3%80%91%E3%82%A2%E3%83%8B%E3%83%A1%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）**
+* **Classroom☆Crisis（[白崎イリス](https://www.youtube.com/watch?v=0gwm-zf_2Yw&ab_channel=maidigitv)）**
+* **モンスター娘のいる日常（[ミーア](https://www.youtube.com/watch?v=Zo-3IlY_lJM&ab_channel=TOHOanimation%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）**
