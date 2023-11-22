@@ -127,3 +127,21 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **パンチライン（[成木野みかたん](https://www.youtube.com/watch?v=OlGBUDRPqjI&ab_channel=%E3%80%90%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93%E3%80%91%E3%82%A2%E3%83%8B%E3%83%A1%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）**
 * **Classroom☆Crisis（[白崎イリス](https://www.youtube.com/watch?v=0gwm-zf_2Yw&ab_channel=maidigitv)）**
 * **モンスター娘のいる日常（[ミーア](https://www.youtube.com/watch?v=Zo-3IlY_lJM&ab_channel=TOHOanimation%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）**
+
+**2016年**
+* この素晴らしい世界に祝福を！（[アクア](https://www.youtube.com/watch?v=SuNi339gKIg&ab_channel=KADOKAWAanime)）
+* ディバインゲート（[ユカリ](https://www.youtube.com/watch?v=u7gqmRyl7d0)）
+
+* ハイスクール・フリート（知名もえか）
+
+* 文豪ストレイドッグス 第1シーズン（[エリス](https://www.google.com/search?sca_esv=569101513&q=%E6%96%87%E8%B1%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%89%E3%83%83%E3%82%B0%E3%82%B9+%E3%82%A8%E3%83%AA%E3%82%B9&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjYh8a_gs2BAxXUMHAKHeNjCu4Q0pQJegQIDBAB&cshid=1695894474868422&biw=1280&bih=610&dpr=1.5)）
+
+
+* クオリディア・コード（[八重垣青生](https://www.google.com/search?q=%E5%85%AB%E9%87%8D%E5%9E%A3%E9%9D%92%E7%94%9F&sca_esv=571511976&hl=ja&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjH9ZSvtuOBAxVaavUHHW9HDoUQ_AUoAXoECAMQAw&cshid=1696664275110473&biw=1920&bih=969&dpr=1)）
+* 終末のイゼッタ（[ゾフィー](https://x.com/izetta2016/status/804619188136386560?s=20)）
+
+
+* ニンジャスレイヤー フロムアニメイシヨン スペシャル・エディシヨン版（ヤモト・コキ）
+* パズドラクロス（ソニア）
+
+* WWW.WORKING!!（鎌倉志保）
