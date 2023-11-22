@@ -13,4 +13,4 @@
 ・作品共演者集計
 
 ### ライブ、イベント感想ブログ
-[うじゃの遺言帳](https://ujauja43.jimdo.com/)
+・[うじゃの遺言帳](https://ujauja43.jimdo.com/)
