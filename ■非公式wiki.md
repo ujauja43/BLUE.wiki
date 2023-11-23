@@ -157,7 +157,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **オーバーロードII（[クルシュ・ルールー](https://overlord-anime.com/_season2/character/)）**
 * **BEATLESS（[メトーデ](https://x.com/BEATLESS_info/status/949911747959246848?s=20)）**
 * 東京喰種トーキョーグール re:（霧嶋董香）
-* 兄に付ける薬はない！-快把我哥帯走-（時秒）
+* 兄に付ける薬はない！2-快把我哥帯走2- （時秒）
 * **バキ（[松本梢江](https://youtu.be/ZI5sVsdU3mI)）**
 * **叛逆性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=NiJieCHJUBY&ab_channel=%E3%83%8F%E3%83%94%E3%83%8D%E3%83%83%E3%83%88%E3%83%94%E3%82%AF%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA)）**
 * **弱酸性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=PeQk1PkbPuM&ab_channel=%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)）**
