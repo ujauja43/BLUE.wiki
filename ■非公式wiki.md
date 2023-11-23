@@ -153,7 +153,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 **2018年**
 * **新幹線変形ロボ シンカリオン THE ANIMATION（[三原フタバ](https://www.youtube.com/watch?v=YtrXTU273-4)）**
 * **キリングバイツ（[宇崎瞳〈ラーテル〉](https://www.youtube.com/watch?v=0nXo6rFegIs)）**
-* **七つの大罪 戒めの復活（エリザベス、[リズ](https://2nd.7-taizai.net/story/9.html)、[少年バン](https://2nd.7-taizai.net/story/10.html)）**
+* 七つの大罪 戒めの復活（エリザベス、[リズ](https://2nd.7-taizai.net/story/9.html)、[少年バン](https://2nd.7-taizai.net/story/10.html)）
 * **オーバーロードII（[クルシュ・ルールー](https://overlord-anime.com/_season2/character/)）**
 * **BEATLESS（[メトーデ](https://x.com/BEATLESS_info/status/949911747959246848?s=20)）**
 * 東京喰種トーキョーグール re:（霧嶋董香）
