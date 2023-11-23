@@ -13,7 +13,7 @@ Wikipedia contributors, "雨宮天," Wikipedia
 https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=96765620
 (accessed September 1, 2023).
 
-[■非公式ウィキ更新履歴](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9D%9E%E5%85%AC%E5%BC%8F%E3%82%A6%E3%82%A3%E3%82%AD/_history)
+[■非公式ウィキ更新履歴](https://github.com/ujauja43/BLUE/wiki/%E2%96%A0%E9%9D%9E%E5%85%AC%E5%BC%8Fwiki/_history)
 
 ***
 # 雨宮天
