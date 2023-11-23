@@ -13,4 +13,4 @@
 ・**[共演者数集計[作品・シリーズ別]](https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vTbuQZ7p-Cj2NxmMKkdLlAuz0BixwEzz8b0_hfcXE-57oXaloak0B2NgCBuLzWjEBaZNWsw0TBmmOoJ/pubhtml#)**
 
 ### ライブ、イベント感想ブログ
-・[うじゃの遺言帳](https://ujauja43.jimdo.com/)
+・**[うじゃの遺言帳](https://ujauja43.jimdo.com/)**
