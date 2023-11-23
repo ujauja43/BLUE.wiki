@@ -148,7 +148,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **兄に付ける薬はない！-快把我哥帯走-（[時秒](https://www.youtube.com/watch?v=Ui22bSWs8hw)、生徒）**
 * **Re:CREATORS（[鹿屋瑠偉](https://www.youtube.com/watch?v=cVqw5dZOUEQ)）**
 * **バトルガール ハイスクール（[成海遥香](https://colopl.co.jp/battlegirl-hs/chara/)）**
-* UQ HOLDER! 〜魔法先生ネギま!2〜（[春日美柑](https://www.google.com/search?q=%E6%98%A5%E6%97%A5%E7%BE%8E%E6%9F%91%E3%80%80UQ+HOLDER&sca_esv=571511976&tbm=isch&source=lnms&sa=X&ved=2ahUKEwj7oa7KqOOBAxUFBYgKHYovCHIQ_AUoAXoECAEQAw&biw=1920&bih=969&dpr=1)）
+* **UQ HOLDER! 〜魔法先生ネギま!2〜（[春日美柑](https://www.google.com/search?q=%E6%98%A5%E6%97%A5%E7%BE%8E%E6%9F%91%E3%80%80UQ+HOLDER&sca_esv=571511976&tbm=isch&source=lnms&sa=X&ved=2ahUKEwj7oa7KqOOBAxUFBYgKHYovCHIQ_AUoAXoECAEQAw&biw=1920&bih=969&dpr=1)）**
 
 **2018年**
 * **新幹線変形ロボ シンカリオン THE ANIMATION（[三原フタバ](https://www.youtube.com/watch?v=YtrXTU273-4)）**
