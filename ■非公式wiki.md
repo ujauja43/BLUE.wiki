@@ -141,6 +141,24 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 文豪ストレイドッグス 第2シーズン（エリス）
 * **終末のイゼッタ（[ゾフィー](https://x.com/izetta2016/status/804619188136386560?s=20)）**
 
+**2017年**
+* **ハンドシェイカー（[ムスブ / 高槻結](http://project-hs.net/character/other-character/)）**
+* この素晴らしい世界に祝福を！2（アクア）
+* **亜人ちゃんは語りたい（[クルツ](https://demichan.com/story/07.html)）**
+* **兄に付ける薬はない！-快把我哥帯走-（[時秒](https://www.youtube.com/watch?v=Ui22bSWs8hw)、生徒）**
+* **Re:CREATORS（[鹿屋瑠偉](https://www.youtube.com/watch?v=cVqw5dZOUEQ)）**
+* **バトルガール ハイスクール（[成海遥香](https://colopl.co.jp/battlegirl-hs/chara/)）**
+* UQ HOLDER! 〜魔法先生ネギま!2〜（[春日美柑](https://www.google.com/search?q=%E6%98%A5%E6%97%A5%E7%BE%8E%E6%9F%91%E3%80%80UQ+HOLDER&sca_esv=571511976&tbm=isch&source=lnms&sa=X&ved=2ahUKEwj7oa7KqOOBAxUFBYgKHYovCHIQ_AUoAXoECAEQAw&biw=1920&bih=969&dpr=1)）
 
-
-
+**2018年**
+* **新幹線変形ロボ シンカリオン THE ANIMATION（[三原フタバ](https://www.youtube.com/watch?v=YtrXTU273-4)）**
+* **キリングバイツ（[宇崎瞳〈ラーテル〉](https://www.youtube.com/watch?v=0nXo6rFegIs)）**
+* **七つの大罪 戒めの復活（エリザベス、[リズ](https://2nd.7-taizai.net/story/9.html)、[少年バン](https://2nd.7-taizai.net/story/10.html)）**
+* **オーバーロードII（[クルシュ・ルールー](https://overlord-anime.com/_season2/character/)）**
+* **BEATLESS（[メトーデ](https://x.com/BEATLESS_info/status/949911747959246848?s=20)）**
+* 東京喰種トーキョーグール re:（霧嶋董香）
+* 兄に付ける薬はない！-快把我哥帯走-（時秒）
+* **バキ（[松本梢江](https://youtu.be/ZI5sVsdU3mI)）**
+* **叛逆性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=NiJieCHJUBY&ab_channel=%E3%83%8F%E3%83%94%E3%83%8D%E3%83%83%E3%83%88%E3%83%94%E3%82%AF%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA)）**
+* **弱酸性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=PeQk1PkbPuM&ab_channel=%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)）**
+* **青春ブタ野郎はバニーガール先輩の夢を見ない（[広川卯月](https://twitter.com/aobuta_anime/status/1684519009071534080?s=20)）**
