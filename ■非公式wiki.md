@@ -162,3 +162,17 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **叛逆性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=NiJieCHJUBY&ab_channel=%E3%83%8F%E3%83%94%E3%83%8D%E3%83%83%E3%83%88%E3%83%94%E3%82%AF%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA)）**
 * **弱酸性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=PeQk1PkbPuM&ab_channel=%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)）**
 * **青春ブタ野郎はバニーガール先輩の夢を見ない（[広川卯月](https://twitter.com/aobuta_anime/status/1684519009071534080?s=20)）**
+
+**2019年**
+* 叛逆性ミリオンアーサー 第2シーズン（団長アーサー）
+* 弱酸性ミリオンアーサー（団長アーサー）
+* **異世界かるてっと（[アクア](https://www.youtube.com/watch?v=vo_ZX1e8Z5g)）**
+* パズドラ（ソニア）
+* 文豪ストレイドッグス 第3シーズン（エリス）
+* **ダンベル何キロ持てる?（[奏流院朱美](https://www.youtube.com/watch?v=2YPtn01c66M)）**
+* **ドラえもん（[キャンディ](https://thetv.jp/news/detail/203149/1232078/)）**
+* **アズールレーン（[イラストリアス](https://twitter.com/azurlane_anime/status/1178977960092528640?s=20)）**
+* 兄に付ける薬はない！3-快把我哥帯走3- （時秒）
+* 七つの大罪 神々の逆鱗（エリザベス、リズ、[デラ](https://www.google.com/search?sca_esv=568400477&hl=ja&q=%E3%83%87%E3%83%A9%E3%80%80%E4%B8%83%E3%81%A4%E3%81%AE%E5%A4%A7%E7%BD%AA&tbm=isch&source=lnms&sa=X&ved=2ahUKEwia1az2vceBAxUwrlYBHSIvB8gQ0pQJegQIChAB&biw=1280&bih=610&dpr=1.5)）
+* **旗揚！けものみち（仲間、[イオアナ](https://twitter.com/hatakemoanime/status/1189585383429955584)）**
+
