@@ -176,3 +176,17 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 七つの大罪 神々の逆鱗（エリザベス、リズ、[デラ](https://www.google.com/search?sca_esv=568400477&hl=ja&q=%E3%83%87%E3%83%A9%E3%80%80%E4%B8%83%E3%81%A4%E3%81%AE%E5%A4%A7%E7%BD%AA&tbm=isch&source=lnms&sa=X&ved=2ahUKEwia1az2vceBAxUwrlYBHSIvB8gQ0pQJegQIChAB&biw=1280&bih=610&dpr=1.5)）
 * **旗揚！けものみち（仲間、[イオアナ](https://twitter.com/hatakemoanime/status/1189585383429955584)）**
 
+**2020年**
+* **マギアレコード 魔法少女まどか☆マギカ外伝（[七海やちよ](https://x.com/magireco/status/1692084181818544288?s=20)）**
+* **空挺ドラゴンズ（[タキタ](https://www.youtube.com/watch?v=U5SLSevgMmc)）**
+* **理系が恋に落ちたので証明してみた。（[氷室菖蒲](https://www.youtube.com/watch?v=yLiZzD95eOM)）**
+* 異世界かるてっと2（アクア）
+* **どるふろ -狂乱篇-（アストラ）**
+* **ソマリと森の神様（[フェオドラ](https://www.google.com/search?sca_esv=571492166&hl=ja&sxsrf=AM9HkKmiWfN5DS0-TlBcAYW4CI-MSGvk1A:1696649778791&q=%E3%83%95%E3%82%A7%E3%82%AA%E3%83%89%E3%83%A9%E3%80%80%E3%82%BD%E3%83%9E%E3%83%AA%E3%81%A8%E6%A3%AE%E3%81%AE%E7%A5%9E%E6%A7%98&tbm=isch&source=lnms&sa=X&ved=2ahUKEwip2P36gOOBAxVSfN4KHexxCBYQ0pQJegQIChAB&biw=1920&bih=969&dpr=1)）**
+* **乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…（[キース・クラエス〈幼少期〉](https://www.youtube.com/watch?v=60sl9y5NQkc&ab_channel=AsmikAce)）**
+* **天晴爛漫！（[ジン・シャーレン](http://appareranman.com/chara04.html)）**
+* **プリンセスコネクト!Re:Dive（[ミヤコ](https://x.com/priconne_redive/status/891131667540172801?s=20)） **
+* **彼女、お借りします（[水原千鶴](https://www.youtube.com/watch?v=CWbmkYPxRu8)） **
+* 兄に付ける薬はない！4-快把我哥帯走4- （時秒）
+* 魔法科高校の劣等生 来訪者編（光井ほのか）
+* **キミと僕の最後の戦場、あるいは世界が始まる聖戦（[アリスリーゼ・ルゥ・ネビュリス9世](https://www.youtube.com/watch?v=jf32W2DzkNU)）**
