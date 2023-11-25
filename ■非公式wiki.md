@@ -192,7 +192,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **キミと僕の最後の戦場、あるいは世界が始まる聖戦（[アリスリーゼ・ルゥ・ネビュリス9世](https://www.youtube.com/watch?v=jf32W2DzkNU)）**
 
 **2021年**
-* 七つの大罪 憤怒の審判（エリザベス
+* 七つの大罪 憤怒の審判（エリザベス）
 * **俺だけ入れる隠しダンジョン（[エルナ](https://x.com/kakushidungeon/status/1352664825164402688?s=20)）**
 * **IDOLY PRIDE（[天動瑠依](https://www.youtube.com/watch?v=zV9rXOx7vFE&feature=youtu.be&ab_channel=IDOLYPRIDE%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AA%E3%83%BC%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89%EF%BC%88%E3%82%A2%E3%82%A4%E3%83%97%E3%83%A9%EF%BC%89)）**
 * **文豪ストレイドッグス わん!（エリス）**
