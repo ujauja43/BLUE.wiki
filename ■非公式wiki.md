@@ -226,3 +226,12 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **僕らの雨いろプロトコル（[三枝悠宇](https://www.youtube.com/watch?v=5RrSmG1MCjk)）**
 * **アイドルマスター ミリオンライブ!（[北沢志保](https://youtu.be/_YD0jTHxLlo)）**
 * 七つの大罪 黙示録の四騎士（ナレーション）
+
+**2024年**
+* **異修羅（[晴天のカーテ](https://x.com/ishura_anime/status/1721829849629934008?s=20)）**
+* 響け！ユーフォニアム３（久石奏）
+* キミと僕の最後の戦場、あるいは世界が始まる聖戦 season II(アスリーゼ・ルゥ・ネビュリス 9世)
+
+
+### 劇場アニメ
+**2012年**
