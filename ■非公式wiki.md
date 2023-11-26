@@ -209,7 +209,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 理系が恋に落ちたので証明してみた。r=1-sinθ（氷室菖蒲）
 * マギアレコード 魔法少女まどか☆マギカ外伝 Final SEASON –浅き夢の暁-（七海やちよ）
 * **エスタブライフ グレイトエスケープ（[ビバルデ](https://x.com/establife/status/1521758022715920386?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
-* **ヒロインたるもの!〜嫌われヒロインと内緒のお仕事〜（[成海聖奈](https://www.youtube.com/watch?v=o1WXFxHXieM)）**
+* ヒロインたるもの!〜嫌われヒロインと内緒のお仕事〜（成海聖奈）
 * **乙女ゲー世界はモブに厳しい世界です（[ヘルトルーデ・セラ・ファンオース](https://x.com/mobseka/status/1408365295098482690?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
 * 彼女、お借りします season2（水原千鶴）
 * **よふかしのうた（[七草ナズナ](https://m.youtube.com/watch?v=ukO-ZdWS3j8&t=24s&pp=ygUY44KI44G144GL44GX44Gu44GG44GfIHB2)）**
@@ -241,3 +241,22 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * ラブライブ！The School Idol Movie（スクールアイドル）
 * **劇場版デート・ア・ライブ 万由里ジャッジメント（[万由里](https://www.youtube.com/watch?v=06KW8dnrMVQ&ab_channel=KADOKAWAanime)）**
 * **心が叫びたがってるんだ。（[仁藤菜月](https://www.youtube.com/watch?v=xjsJPAExuLg)）**
+
+**2016年**
+* **ずっと前から好きでした。～告白実行委員会～（[成海聖奈](https://www.youtube.com/watch?v=o1WXFxHXieM)）**
+* 劇場版マジェスティックプリンス 覚醒の遺伝子（[ユイ・マガリャネス](http://mjp-anime.jp/movie/chara/ct15.html)）
+* 好きになるその瞬間を。〜告白実行委員会〜（成海聖奈）
+
+**2017年**
+* **BLAME!（[づる](http://www.blame.jp/movie/)）**
+* 劇場版 魔法科高校の劣等生 星を呼ぶ少女（光井ほのか）
+
+**2018年**
+* 文豪ストレイドッグス DEAD APPLE（エリス）
+* 劇場版七つの大罪 天空の囚われ人（エリザベス）
+
+**2019年**
+* **劇場版 響け！ユーフォニアムシリーズ（[久石奏](https://x.com/anime_eupho/status/1687040619900723200?s=20)）**
+* **薄暮（[リナ](https://www.hakubo-movie.jp/index.html)）**
+* 映画 この素晴らしい世界に祝福を！紅伝説（アクア）
+* 劇場版 新幹線変形ロボ シンカリオン 未来からきた神速のALFA-X（三原フタバ）
