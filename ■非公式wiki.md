@@ -224,14 +224,20 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **うちの会社の小さい先輩の話（[春名宏実](https://www.google.com/search?sca_esv=571483486&sxsrf=AM9HkKlymcot_ydXtVdo3LHdzXT9CqqpvQ:1696647567598&q=%E6%98%A5%E5%90%8D%E5%AE%8F%E5%AE%9F%E3%80%80%E3%81%86%E3%81%A1%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%AE&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjWhM3c-OKBAxVDbN4KHWYSDjYQ0pQJegQIDBAB&biw=1920&bih=969&dpr=1)）**
 * **ひきこまり吸血姫の悶々（[仮面の女 / ミリセント・ブルーナイト](https://x.com/komarin_PR/status/1716801716778311922?s=20)）**
 * **僕らの雨いろプロトコル（[三枝悠宇](https://www.youtube.com/watch?v=5RrSmG1MCjk)）**
-* **アイドルマスター ミリオンライブ!（[北沢志保](https://youtu.be/_YD0jTHxLlo)）**
+* アイドルマスター ミリオンライブ!（北沢志保）
 * 七つの大罪 黙示録の四騎士（ナレーション）
 
 **2024年**
 * **異修羅（[晴天のカーテ](https://x.com/ishura_anime/status/1721829849629934008?s=20)）**
 * 響け！ユーフォニアム３（久石奏）
-* キミと僕の最後の戦場、あるいは世界が始まる聖戦 season II(アスリーゼ・ルゥ・ネビュリス 9世)
+* キミと僕の最後の戦場、あるいは世界が始まる聖戦 season II（アスリーゼ・ルゥ・ネビュリス 9世)
 
 
 ### 劇場アニメ
-**2012年**
+**2014年**
+* **THE IDOLM@STER MOVIE 輝きの向こう側へ！（（[北沢志保](https://youtu.be/_YD0jTHxLlo)）**
+
+**2015年**
+* ラブライブ！The School Idol Movie（スクールアイドル）
+* **劇場版デート・ア・ライブ 万由里ジャッジメント（[万由里](https://www.youtube.com/watch?v=06KW8dnrMVQ&ab_channel=KADOKAWAanime)）**
+* **心が叫びたがってるんだ。（[仁藤菜月](https://www.youtube.com/watch?v=xjsJPAExuLg)）**
