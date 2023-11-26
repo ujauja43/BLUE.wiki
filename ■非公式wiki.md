@@ -195,9 +195,34 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 七つの大罪 憤怒の審判（エリザベス）
 * **俺だけ入れる隠しダンジョン（[エルナ](https://x.com/kakushidungeon/status/1352664825164402688?s=20)）**
 * **IDOLY PRIDE（[天動瑠依](https://www.youtube.com/watch?v=zV9rXOx7vFE&feature=youtu.be&ab_channel=IDOLYPRIDE%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AA%E3%83%BC%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89%EF%BC%88%E3%82%A2%E3%82%A4%E3%83%97%E3%83%A9%EF%BC%89)）**
-* **文豪ストレイドッグス わん!（エリス）**
-* **魔法科高校の優等生（光井ほのか）**
+* 文豪ストレイドッグス わん!（エリス）
+* 魔法科高校の優等生（光井ほのか）
 * 乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…Ｘ（キース・クラエス〈幼少期〉）
 * マギアレコード 魔法少女まどか☆マギカ外伝 2nd SEASON -覚醒前夜-（七海やちよ）
 * **見える子ちゃん（[四谷みこ](https://x.com/red_prideofeden/status/1442036222398906374?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
 * **真の仲間じゃないと勇者のパーティーを追い出されたので、辺境でスローライフすることにしました（[ヤランドララ](https://x.com/shinnonakama_tv/status/1706202877163974705?s=20)）**
+
+**2022年**
+* **明日ちゃんのセーラー服（[木崎江利花](https://m.youtube.com/watch?v=WrS9rUKxzSo)）**
+* 新幹線変形ロボ シンカリオンＺ（三原フタバ）
+* プリンセスコネクト！Re:Dive season2（ミヤコ）
+* 理系が恋に落ちたので証明してみた。r=1-sinθ（氷室菖蒲）
+* マギアレコード 魔法少女まどか☆マギカ外伝 Final SEASON –浅き夢の暁-（七海やちよ）
+* **エスタブライフ グレイトエスケープ（[ビバルデ](https://x.com/establife/status/1521758022715920386?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
+* **ヒロインたるもの!〜嫌われヒロインと内緒のお仕事〜（[成海聖奈](https://www.youtube.com/watch?v=o1WXFxHXieM)）**
+* **乙女ゲー世界はモブに厳しい世界です（[ヘルトルーデ・セラ・ファンオース](https://x.com/mobseka/status/1408365295098482690?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
+* 彼女、お借りします season2（水原千鶴）
+* **よふかしのうた（[七草ナズナ](https://m.youtube.com/watch?v=ukO-ZdWS3j8&t=24s&pp=ygUY44KI44G144GL44GX44Gu44GG44GfIHB2)）**
+
+**2023年**
+* **スパイ教室（[リリィ](https://www.youtube.com/watch?v=v-OEWwZLvm4)）**
+* **久保さんは僕を許さない（[久保沙貴](https://kubosan-anime.jp/chara/saki.html)）**
+* 文豪ストレイドッグス 第4シーズン（エリス）
+* **君は放課後インソムニア（[曲早矢](https://twitter.com/kimisomu_anime/status/1666827422359228417)）**
+* **この素晴らしい世界に爆焔を!（青髪の作業員 / 青髪の冒険者）**
+* **ゾン100〜ゾンビになるまでにしたい100のこと〜（[鳳沙織](https://x.com/kosamehal/status/1677968289790820352?s=20)）**
+* **うちの会社の小さい先輩の話（[春名宏実](https://www.google.com/search?sca_esv=571483486&sxsrf=AM9HkKlymcot_ydXtVdo3LHdzXT9CqqpvQ:1696647567598&q=%E6%98%A5%E5%90%8D%E5%AE%8F%E5%AE%9F%E3%80%80%E3%81%86%E3%81%A1%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%AE&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjWhM3c-OKBAxVDbN4KHWYSDjYQ0pQJegQIDBAB&biw=1920&bih=969&dpr=1)）**
+* **ひきこまり吸血姫の悶々（[仮面の女 / ミリセント・ブルーナイト](https://x.com/komarin_PR/status/1716801716778311922?s=20)）**
+* **僕らの雨いろプロトコル（[三枝悠宇](https://www.youtube.com/watch?v=5RrSmG1MCjk)）**
+* **アイドルマスター ミリオンライブ!（[北沢志保](https://youtu.be/_YD0jTHxLlo)）**
+* 七つの大罪 黙示録の四騎士（ナレーション）
