@@ -260,3 +260,18 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **薄暮（[リナ](https://www.hakubo-movie.jp/index.html)）**
 * 映画 この素晴らしい世界に祝福を！紅伝説（アクア）
 * 劇場版 新幹線変形ロボ シンカリオン 未来からきた神速のALFA-X（三原フタバ）
+
+**2020年**
+* 劇場版 ハイスクール・フリート（知名もえか）
+* HoneyWorks 10th Anniversary "LIP×LIP FILM×LIVE"（成海聖奈）
+
+**2021年**
+* 劇場版七つの大罪 光に呪われし者たち（エリザベス）
+
+**2022年**
+* **クレヨンしんちゃん もののけニンジャ珍風伝（[風子](https://m.youtube.com/watch?time_continue=6&v=YXCS-WJA_Xs&embeds_referring_euri=https://dic.pixiv.net/&source_ve_path=MTM5MTE3LDIzODUx&feature=emb_title)）**
+* 劇場版 異世界かるてっと 〜あなざーわーるど〜（アクア）
+
+**2023年**
+* 青春ブタ野郎はおでかけシスターの夢を見ない（広川卯月)
+* 特別編 響け！ユーフォニアム〜アンサンブルコンテスト〜（久石奏）
