@@ -160,7 +160,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 兄に付ける薬はない！2-快把我哥帯走2- （時秒）
 * **バキ（[松本梢江](https://youtu.be/ZI5sVsdU3mI)）**
 * **叛逆性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=NiJieCHJUBY&ab_channel=%E3%83%8F%E3%83%94%E3%83%8D%E3%83%83%E3%83%88%E3%83%94%E3%82%AF%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA)）**
-* **弱酸性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=PeQk1PkbPuM&ab_channel=%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)）**
+* 弱酸性ミリオンアーサー（[団長アーサー](https://www.youtube.com/watch?v=PeQk1PkbPuM&ab_channel=%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)）
 * **青春ブタ野郎はバニーガール先輩の夢を見ない（[広川卯月](https://twitter.com/aobuta_anime/status/1684519009071534080?s=20)）**
 
 **2019年**
@@ -280,7 +280,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 ### Webアニメ
 **2014年**
 * アカ斬る！劇場（アカメ）
-* 魔法科高校の劣等生 「よくわかる魔法科！第4回」
+* 魔法科高校の劣等生 「よくわかる魔法科！第4回」（[光井ほのか](https://www.youtube.com/watch?time_continue=5&v=5iW8ndK3zno)）
 * **ベルサイユのばら(チャンネル5.5版)（[マリー・アントワネット](https://www.animatetimes.com/news/img.php?id=1415959278&p=1&n=7)、微生物マリー・アントワネット）**
 * **天空侵犯（本城ゆり）**
 
@@ -289,5 +289,5 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **ニンジャスレイヤー フロムアニメイション（[ヤモト・コキ](http://www.ninjaslayer-animation.com/character/05.html)）**
 
 **2016年**
-* ファントム オブ キル -Zeroからの反逆-
-* 弱酸性ミリオンアーサー（子供B、女性たち、ケルピー）
+* ファントム オブ キル -Zeroからの反逆-（[ティルフィング](https://www.youtube.com/watch?v=ZiZYPdt0vVg&ab_channel=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEFgG)）
+* **弱酸性ミリオンアーサー（[子供B](https://www.youtube.com/watch?v=U0-ZLQMZ9Xs&pp=ygUl5byx6YW45oCn44Of44Oq44Kq44Oz44Ki44O844K144O8ICMyNg%3D%3D)、[女性たち](https://www.youtube.com/watch?v=fyEVde3Jsuc)、[ケルピー](https://www.youtube.com/watch?v=0GlHOfMgFJw&pp=ygUl5byx6YW45oCn44Of44Oq44Kq44Oz44Ki44O844K144O8ICMzNQ%3D%3D)）**
