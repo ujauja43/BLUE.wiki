@@ -293,7 +293,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **弱酸性ミリオンアーサー（[子供B](https://www.youtube.com/watch?v=U0-ZLQMZ9Xs&pp=ygUl5byx6YW45oCn44Of44Oq44Kq44Oz44Ki44O844K144O8ICMyNg%3D%3D)、[女性たち](https://www.youtube.com/watch?v=fyEVde3Jsuc)、[ケルピー](https://www.youtube.com/watch?v=0GlHOfMgFJw&pp=ygUl5byx6YW45oCn44Of44Oq44Kq44Oz44Ki44O844K144O8ICMzNQ%3D%3D)）**
 
 **2017年**
-* 夢が覚めるまで（[ユキ](https://www.youtube.com/watch?v=u79x7HzB9SQ)、彼女）
+* **夢が覚めるまで（[ユキ](https://www.youtube.com/watch?v=u79x7HzB9SQ)、彼女）**
 
 **2018年**
 * 弱酸性ミリオンアーサー([団長アーサー](https://www.youtube.com/watch?v=PeQk1PkbPuM&ab_channel=%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)）
