@@ -132,7 +132,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **この素晴らしい世界に祝福を！（[アクア](https://www.youtube.com/watch?v=SuNi339gKIg&ab_channel=KADOKAWAanime)）**
 * **ディバインゲート（[ユカリ](https://www.youtube.com/watch?v=u7gqmRyl7d0)）**
 * **ハイスクール・フリート（[知名もえか](https://www.hai-furi.com/character/06_01/)）**
-* **ニンジャスレイヤー フロムアニメイシヨン スペシャル・エディシヨン版（[ヤモト・コキ](http://www.ninjaslayer-animation.com/character/05.html)）**
+* ニンジャスレイヤー フロムアニメイシヨン スペシャル・エディシヨン版（ヤモト・コキ）
 * **文豪ストレイドッグス 第1シーズン（[エリス](https://www.google.com/search?sca_esv=569101513&q=%E6%96%87%E8%B1%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%89%E3%83%83%E3%82%B0%E3%82%B9+%E3%82%A8%E3%83%AA%E3%82%B9&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjYh8a_gs2BAxXUMHAKHeNjCu4Q0pQJegQIDBAB&cshid=1695894474868422&biw=1280&bih=610&dpr=1.5)）**
 * **パズドラクロス（[ソニア](https://neoapo.com/characters/31710)）**
 * **クオリディア・コード（[八重垣青生](https://www.google.com/search?q=%E5%85%AB%E9%87%8D%E5%9E%A3%E9%9D%92%E7%94%9F&sca_esv=571511976&hl=ja&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjH9ZSvtuOBAxVaavUHHW9HDoUQ_AUoAXoECAMQAw&cshid=1696664275110473&biw=1920&bih=969&dpr=1)）**
@@ -275,3 +275,19 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 **2023年**
 * 青春ブタ野郎はおでかけシスターの夢を見ない（広川卯月)
 * 特別編 響け！ユーフォニアム〜アンサンブルコンテスト〜（久石奏）
+
+
+### Webアニメ
+**2014年**
+* アカ斬る！劇場（アカメ）
+* 魔法科高校の劣等生 「よくわかる魔法科！第4回」
+* **ベルサイユのばら(チャンネル5.5版)（[マリー・アントワネット](https://www.animatetimes.com/news/img.php?id=1415959278&p=1&n=7)、微生物マリー・アントワネット）**
+* **天空侵犯（本城ゆり）**
+
+**2015年**
+* **おにくだいすき！ゼウシくん 2期（[ゼウシくんママ](https://moca-news.net/article/2015/03/29/10000a_/01/)）**
+* **ニンジャスレイヤー フロムアニメイション（[ヤモト・コキ](http://www.ninjaslayer-animation.com/character/05.html)）**
+
+**2016年**
+* ファントム オブ キル -Zeroからの反逆-
+* 弱酸性ミリオンアーサー（子供B、女性たち、ケルピー）
