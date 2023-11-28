@@ -291,3 +291,21 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 **2016年**
 * ファントム オブ キル -Zeroからの反逆-（[ティルフィング](https://www.youtube.com/watch?v=ZiZYPdt0vVg&ab_channel=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEFgG)）
 * **弱酸性ミリオンアーサー（[子供B](https://www.youtube.com/watch?v=U0-ZLQMZ9Xs&pp=ygUl5byx6YW45oCn44Of44Oq44Kq44Oz44Ki44O844K144O8ICMyNg%3D%3D)、[女性たち](https://www.youtube.com/watch?v=fyEVde3Jsuc)、[ケルピー](https://www.youtube.com/watch?v=0GlHOfMgFJw&pp=ygUl5byx6YW45oCn44Of44Oq44Kq44Oz44Ki44O844K144O8ICMzNQ%3D%3D)）**
+
+**2017年**
+* 夢が覚めるまで（[ユキ](https://www.youtube.com/watch?v=u79x7HzB9SQ)、彼女）
+
+**2018年**
+* 弱酸性ミリオンアーサー([団長アーサー](https://www.youtube.com/watch?v=PeQk1PkbPuM&ab_channel=%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)）
+
+**2019年**
+* 白猫プロジェクト「ミニアニメ 蒼空の竜騎士（ドラグナー）劇場 シエラ編」（[シエラ](https://www.youtube.com/watch?v=VCZLbgdt4A8)）
+* #コンパス 戦闘摂理解析システムジャンヌ ダルク 絆（[ジャンヌ・ダルク](https://www.youtube.com/watch?v=QIf1xBTb6hM)）
+
+**2020年**
+* **薄明の翼（[ルリナ](https://www.youtube.com/watch?v=zKQsL_ilDYU&ab_channel=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E5%85%AC%E5%BC%8FYouTube%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）**
+* バキ 大擂台賽編（松本梢江）
+* 彼女、お借りします ぷち season1（[水原千鶴](https://kanokari-official.com/1st/movie_minianime/)）
+* ミニアニメ・劇団七つの大罪（エリザベス）
+
+**2021年**
