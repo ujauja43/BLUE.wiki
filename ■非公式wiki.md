@@ -296,6 +296,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **夢が覚めるまで（[ユキ](https://www.youtube.com/watch?v=u79x7HzB9SQ)、彼女）**
 
 **2018年**
+* 彼女、お借りします。thepeggies コラボミニアニメ（[水原千鶴](https://twitter.com/kanokari_anime/status/1298187107546984448?s=20)）
 * 弱酸性ミリオンアーサー([団長アーサー](https://www.youtube.com/watch?v=PeQk1PkbPuM&ab_channel=%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)）
 
 **2019年**
@@ -324,3 +325,26 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 七つの大罪 怨嗟のエジンバラ 後編（エリザベス）
 * 範馬刃牙 地上最強の親子喧嘩編（松本梢江）
 * 僕らの雨いろプロトコル ミニアニメ（三枝悠宇）
+
+### OVA
+**2015年**
+* 七つの大罪「英雄たちの戯れ 〜番外編集〜」（エリザベス） - コミックス第16巻DVD付き限定版
+
+**2016年**
+* この素晴らしい世界に祝福を！「この素晴らしいチョーカーに祝福を！」（アクア） - 小説第9巻オリジナルアニメブルーレイ付き同梱版
+* モンスター娘のいる日常（ミーア） - コミックス第11巻OAD付き特装版
+
+**2017年**
+* モンスター娘のいる日常（ミーア） - コミックス第12巻OAD付き特装版
+* ハイスクールフリート OVA（知名もえか）
+* この素晴らしい世界に祝福を！「女騎士のララバイ」（アクア） - 小説第12巻オリジナルアニメブルーレイ付き同梱版
+
+**2018年**
+* 七つの大罪「英雄たちは燥ぐ」 - コミックス第34巻DVD付き限定版
+
+**2020年**
+* 彼女、お借りします。halca コラボミニアニメ（[水原千鶴](https://www.youtube.com/watch?v=pGiYoFQkFzA&feature=youtu.be)） - halca 6thシングル「告白バンジージャンプ」初仕様付期間生産限定盤収録
+* **ゆらぎ荘の幽奈さん（[緋扇かるら](https://www.google.com/search?q=%E7%B7%8B%E6%89%87%E3%81%8B%E3%82%8B%E3%82%89+%E3%82%A2%E3%83%8B%E3%83%A1&tbm=isch&ved=2ahUKEwjp6duz_OKBAxXhqlYBHdKKAn8Q2-cCegQIABAA&oq=%E7%B7%8B%E6%89%87%E3%81%8B%E3%82%8B%E3%82%89+%E3%82%A2%E3%83%8B%E3%83%A1&gs_lcp=CgNpbWcQAzoECCMQJ1DHBljwEGDREmgAcAB4AIABxQGIAbcIkgEDNS40mAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=a80gZamIJOHV2roP0pWK-Ac&bih=969&biw=1920&hl=ja)）- コミックス第24巻アニメBD同梱完全受注限定版**
+
+**2023年**
+* OVA アズールレーン Queen's Orders（イラストリアス）
