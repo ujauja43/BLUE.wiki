@@ -320,7 +320,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 七つの大罪 怨嗟のエジンバラ前編（エリザベス）
 
 **2023年**
-* **メンダコのめんめん（[めんめん、深海の声（ナレーション](https://www.youtube.com/channel/UC2duOQ5IxvXIXKdFiYAhadQ)）**
+* **メンダコのめんめん（[めんめん、深海の声（ナレーション](https://www.youtube.com/channel/UC2duOQ5IxvXIXKdFiYAhadQ)））**
 * 範馬刃牙 外伝ピクル＋野人戦争編（松本梢江）
 * 七つの大罪 怨嗟のエジンバラ 後編（エリザベス）
 * 範馬刃牙 地上最強の親子喧嘩編（松本梢江）
@@ -348,3 +348,5 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 **2023年**
 * OVA アズールレーン Queen's Orders（イラストリアス）
+
+### ゲーム
