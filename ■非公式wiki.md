@@ -87,7 +87,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 ***
 ## 出演
-太字はシリーズ1作目。分割2クールは1クール目にて記載（2クール目は記載しない）
+太字は初出1作目。続編は細字。分割2クールは1クール目にて記載（2クール目は記載しない）
 
 [（詳細は担当キャラクター集計 参照。「TVアニメ」や「ゲーム」などの分類ごちゃ混ぜで出演年代別に閲覧したい際はこちらのリンク先へ）](https://docs.google.com/spreadsheets/d/e/2PACX-1vTj_nkGtkunZikqEDeR9YkHByNlbrv_fFYnCBJKjh66w_aiJV5MVMCTRDd6vn76g_5V0gihHFnd6p9o/pubhtml?gid=1172259098&single=true)
 
