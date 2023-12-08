@@ -235,7 +235,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 ### 劇場アニメ
 **2014年**
-* **THE IDOLM@STER MOVIE 輝きの向こう側へ！（（[北沢志保](https://youtu.be/_YD0jTHxLlo)）**
+* THE IDOLM@STER MOVIE 輝きの向こう側へ！（（[北沢志保](https://youtu.be/_YD0jTHxLlo)）
 
 **2015年**
 * ラブライブ！The School Idol Movie（スクールアイドル）
@@ -350,3 +350,29 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * OVA アズールレーン Queen's Orders（イラストリアス）
 
 ### ゲーム
+**2013年**
+* **アイドルマスター ミリオンライブ！（北沢志保）**
+* ガイストクラッシャー（緑ヒスイ）
+
+**2014年**
+* **戦国大戦（[久保姫](https://www.google.com/search?q=%E4%B9%85%E4%BF%9D%E5%A7%AB%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&tbm=isch&ved=2ahUKEwi--NWLo8eBAxWApVYBHSgkA1sQ2-cCegQIABAA&oq=%E4%B9%85%E4%BF%9D%E5%A7%AB%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&gs_lcp=CgNpbWcQA1CWBliWBmDjB2gBcAB4AIABU4gBU5IBATGYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=40cSZf76N4DL2roPqMiM2AU&bih=610&biw=1280)、[南松院](https://www.google.com/search?q=%E5%8D%97%E6%9D%BE%E9%99%A2%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&tbm=isch&ved=2ahUKEwinkYiqo8eBAxVbRvUHHYHODHIQ2-cCegQIABAA&oq=%E5%8D%97%E6%9D%BE%E9%99%A2%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&gs_lcp=CgNpbWcQA1DjAljjAmDKCGgAcAB4AIABXYgBqQGSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=I0gSZefzJ9uM1e8PgZ2zkAc&bih=610&biw=1280)、[奈多夫人](https://www.google.com/search?sca_esv=568381026&q=%E5%A5%88%E5%A4%9A%E5%A4%AB%E4%BA%BA%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjx07SHo8eBAxWD_2EKHdqlAaIQ0pQJegQIDBAB&biw=1280&bih=610&dpr=1.5)、[寛庭夫人](https://www.google.com/search?sca_esv=568381026&hl=ja&q=%E5%AF%9B%E5%BA%AD%E5%A4%AB%E4%BA%BA%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&tbm=isch&source=lnms&sa=X&ved=2ahUKEwj_k5jlo8eBAxV1rVYBHc7TDI0Q0pQJegQIDBAB&biw=1280&bih=610&dpr=1.5)、[市場姫](https://www.google.com/search?q=%E5%B8%82%E5%A0%B4%E5%A7%AB%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&tbm=isch&ved=2ahUKEwjdhufno8eBAxUaNN4KHZ99CaQQ2-cCegQIABAA&oq=%E5%B8%82%E5%A0%B4%E5%A7%AB%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&gs_lcp=CgNpbWcQA1D5Alj5AmDIBGgAcAB4AIABaYgBvQGSAQMxLjGYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=pUgSZZ2gCJro-Aaf-6WgCg&bih=610&biw=1280&hl=ja)、[亀寿姫](https://www.google.com/search?q=%E4%BA%80%E5%AF%BF%E5%A7%AB%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&tbm=isch&ved=2ahUKEwiKqPzro8eBAxVyZ_UHHapdDZsQ2-cCegQIABAA&oq=%E4%BA%80%E5%AF%BF%E5%A7%AB%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&gs_lcp=CgNpbWcQA1D9Alj9AmDnBGgAcAB4AIABWYgBqgGSAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=rUgSZcqdNfLO1e8Pqru12Ak&bih=610&biw=1280&hl=ja)、[初芽](https://www.google.com/search?q=%E5%88%9D%E8%8A%BD%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&tbm=isch&ved=2ahUKEwjjzeHwo8eBAxUD32EKHdO5CKcQ2-cCegQIABAA&oq=%E5%88%9D%E8%8A%BD%E3%80%80%E6%88%A6%E5%9B%BD%E5%A4%A7%E6%88%A6&gs_lcp=CgNpbWcQAzIFCAAQgARQkgNYkgNgqQVoAHAAeACAAaMCiAGvA5IBBTAuMS4xmAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=t0gSZaOWOIO-hwPT86K4Cg&bih=610&biw=1280&hl=ja)）**
+* ブレイドアンドソウル（ジン・ハズキ）
+* **FREEDOM WARS フリーダムウォーズ（[シズカ・“フェイク”・ローラン〈オプティ〉](https://youtu.be/zYCdoYUMr-U)）**
+* 魔法科高校の劣等生 LOST ZERO（光井ほのか）
+* **桃色大戦ぱいろん＋/生（[ちまり](https://www.4gamer.net/games/042/G004284/20141008015/)、[空野真央](https://www.onlinegamer.jp/news/201411040013/)）**
+* **ファントム オブ キル（[ティルフィング](https://pk.fg-games.co.jp/character/)）**
+* **乖離性ミリオンアーサー（[卑弥呼](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E5%8D%91%E5%BC%A5%E5%91%BC)、[ケルピー](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%B1%E3%83%AB%E3%83%94%E3%83%BC)）**
+* 魔法科高校の劣等生 Out of Order（光井ほのか）
+
+
+
+
+**2015年**
+* 乖離性ミリオンアーサー（シルキー、コンスタンティン、ヴァレンタイン、エリザベスⅠ、シェリーコート、ダ・ヴィンチ、緑の騎士、グリフレット、サロメ、リヴァイアサン、第六天魔王）
+
+
+**2017年**
+* ファントム オブ キル（アクア）
+
+**2022年**
+* 魔法科高校の劣等生 リローデッド・メモリ（光井ほのか）
