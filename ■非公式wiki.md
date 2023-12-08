@@ -137,7 +137,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **パズドラクロス（[ソニア](https://neoapo.com/characters/31710)）**
 * **クオリディア・コード（[八重垣青生](https://www.google.com/search?q=%E5%85%AB%E9%87%8D%E5%9E%A3%E9%9D%92%E7%94%9F&sca_esv=571511976&hl=ja&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjH9ZSvtuOBAxVaavUHHW9HDoUQ_AUoAXoECAMQAw&cshid=1696664275110473&biw=1920&bih=969&dpr=1)）**
 * 七つの大罪 聖戦の予兆（エリザベス）
-* **WWW.WORKING!!（[鎌倉志保](https://www.youtube.com/watch?v=D_wFXWZBRX4)）**
+* WWW.WORKING!!（[鎌倉志保](https://www.youtube.com/watch?v=D_wFXWZBRX4)）
 * 文豪ストレイドッグス 第2シーズン（エリス）
 * **終末のイゼッタ（[ゾフィー](https://x.com/izetta2016/status/804619188136386560?s=20)）**
 
@@ -286,7 +286,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 **2015年**
 * **おにくだいすき！ゼウシくん 2期（[ゼウシくんママ](https://moca-news.net/article/2015/03/29/10000a_/01/)）**
-* **ニンジャスレイヤー フロムアニメイション（[ヤモト・コキ](http://www.ninjaslayer-animation.com/character/05.html)）**
+* ニンジャスレイヤー フロムアニメイション（[ヤモト・コキ](http://www.ninjaslayer-animation.com/character/05.html)）
 
 **2016年**
 * ファントム オブ キル -Zeroからの反逆-（[ティルフィング](https://www.youtube.com/watch?v=ZiZYPdt0vVg&ab_channel=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEFgG)）
@@ -376,3 +376,56 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 **2022年**
 * 魔法科高校の劣等生 リローデッド・メモリ（光井ほのか）
+
+
+### ドラマCD
+**2013年**
+* **ニンジャスレイヤー「ラスト・ガール・スタンディング」（ヤモト・コキ） - 『ニンジャスレイヤー ザイバツ強襲!』ドラマCD付特装版**
+* THE IDOLM@STER LIVE THE@TER PERFORMANCE 04（北沢志保）
+* 四百二十連敗ガール（毒空木美也子） - 単行本第2巻特装版特典
+
+**2014年**
+* 一週間フレンズ。 「あれからの友達。」（藤宮香織）
+* THE IDOLM@STER LIVE THE@TER HARMONY 03（北沢志保）
+* THE IDOLM@STER「PERFECT IDOL THE MOVIE」（北沢志保） - 劇場版「THE IDOLM@STER MOVIE 輝きの向こう側へ！」Blu-ray/DVD特典CD
+* ニンジャスレイヤー「スワン・ソング・サング・バイ・ア・フェイデッド・クロウ」（ヤモト・コキ） - 『ニンジャスレイヤー キョート・ヘル・オン・アース【上】』ドラマCD付特装版
+* アルドノア・ゼロ「EXTRA EPISODE 03」（アセイラム・ヴァース・アリューシア） - アルドノア・ゼロ Blu-ray&DVD Vol.4特典
+
+**2015年**
+* ファントム オブ キル SPECIAL DRAMA CD（ティルフィング）
+* **うそカノ（[神宮寺トモ](https://www.hakusensha.co.jp/comicslist/42601/)）**
+* **あにめたまえ！ 天声の巫女-たたりたまえ！? 式宮七瀬の挑戦！（[群雲早斬](https://animetamae.chukaio.jp/)）**
+* プラスティックメモリーズ 「朝焼けのスターマイン」アニメ版特典ミニドラマ（アイラ） - 今井麻美 15thシングル「朝焼けのスターマイン」アニメ版特典
+* アルドノア・ゼロ「アルドノア学園の休日」（アセイラム・ヴァース・アリューシア） - アルドノア・ゼロイベント内販売 パンフレット同梱
+* [アルドノア・ゼロ「EXTRA EPISODE 06」](https://www.aldnoahzero.com/#Featured_006)（アセイラム・ヴァース・アリューシア） - TVアニメ「アルドノア・ゼロ」 DVD＆BD 9巻 特典
+* ドラマCD「THE IDOLM@STER MILLION LIVE 2周年オリジナルプレゼントキャンペーンA賞 765プロライブシアター記念パーティー」（北沢志保）
+* プラスティックメモリーズ「01 恋せよ乙女」（アイラ） - TVアニメ「プラスティック・メモリーズ」BD＆DVD 2巻特典
+* [アルドノア・ゼロ Blu-ray&DVD全巻連動購入特典「光の魔法少女 セラム」](https://www.aldnoahzero.com/#Featured_006)（アセイラム・ヴァース・アリューシア） - Blu-ray/DVD全巻連動購入特典
+* 乖離性ミリオンアーサー ドラマCD（特異型卑弥呼）
+* **WEB版 WORKING!! 3巻特典　（鎌倉志保） - 単行本3巻 ドラマCD付き 初回限定特装版**
+* プラスティックメモリーズ「02 ギフティアお悩み相談ネットラジオ『ミルミルミチル』」（アイラ） - TVアニメ「プラスティック・メモリーズ」BD＆DVD 4巻特典
+* THE IDOLM@STER LIVE THE@TER DREAMERS 02（北沢志保）
+* プラスティックメモリーズ「03 君と過ごす、最後の旅」（アイラ） - TVアニメ「プラスティック・メモリーズ」BD＆DVD 7巻特典
+
+**2016年**
+
+この素晴らしい世界に祝福を！サントラ&ドラマCD Vol.1-2 323
+「たまにはこんな爆裂デートを」 - TVアニメ「この素晴らしい世界に祝福を！」とらのあな限定版 全巻連動特典 729
+
+
+心が叫びたがってるんだ。 ボイスドラマ（仁藤菜月） - Blu-ray&DVD特典 330
+ハイスクール・フリート ミニドラマ（2016年 - 2020年、知名もえか[508]） - 2作品[一覧 32]
+ゲーム パンチライン ドラマCD「奇偶のスティッチ改」（成木野みかたん[509]） - 限定版特典
+逆転裁判6 LIMITED EDITION 書き下ろしオリジナルドラマCD（本打栞）
+
+
+
+
+ニンジャスレイヤー「シルバー・シュライン・ライク・ア・バレット」（ヤモト・コキ） - 『ニンジャスレイヤー Wasshoi!ニンジャスレイヤーテレビジヨン祭り!!』企画ドラマCD
+ドラマCD「WEB版 WORKING!! 4巻特典」 - 単行本4巻 超豪華ドラマCD付き 初回限定特装版924
+ドラマCD「WEB版 WORKING!! 5巻特典」 - 単行本5巻 超豪華ドラマCD付き 初回限定特装版1224
+
+**2017年**
+ドラマCD「WWW.WORKING!! 3巻完全生産限定版特典 『河野、ワグナリア辞めるってよ』 - TVアニメ WWW.WORKING!! 3巻完全生産限定版 特典125
+ドラマCD「この素晴らしい世界に祝福を!2 サントラ&ドラマCD Vol.3」
+ドラマCD「WWW.WORKING!! 5巻完全生産限定版特典『恋人なら手を繋ごう』」 - TVアニメ WWW.WORKING!! 5巻完全生産限定版 特典524
