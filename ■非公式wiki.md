@@ -384,7 +384,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * モンスター娘のいる日常オンライン（ミーア）
 * **嫁コレ（[アイラ](https://dengekionline.com/elem/000/001/185/1185399/)、[アセイラム・ヴァース・アリューシア](https://www.animatetimes.com/news/details.php?id=1452837841)）**
 * **クイズRPG 魔法使いと黒猫のウィズ（[シャロン・イェルグ](https://youtu.be/hP4foxbnvQE)）**
-*** ファンタシースターオンライン2es（[ジェネ](https://dengekionline.com/elem/000/001/147/1147898/)）**
+* **ファンタシースターオンライン2es（[ジェネ](https://dengekionline.com/elem/000/001/147/1147898/)）**
 
 
 
