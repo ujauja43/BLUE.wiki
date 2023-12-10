@@ -368,23 +368,23 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 乖離性ミリオンアーサー（[ヴァレンタイン](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3_2016)、[エリザベスⅠ](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%82%A8%E3%83%AA%E3%82%B6%E3%83%99%E3%82%B9%E2%85%A0%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89)、[シェリーコート](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%88)、[ダ・ヴィンチ](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%83%80%E3%83%BB%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%81)、[緑の騎士](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E7%B7%91%E3%81%AE%E9%A8%8E%E5%A3%AB)、[グリフレット](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%B0%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%83%88%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89)、[サロメ](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%82%B5%E3%83%AD%E3%83%A1%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89)、[リヴァイアサン](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%B4%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%B5%E3%83%B3)、[第六天魔王](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E7%AC%AC%E5%85%AD%E5%A4%A9%E9%AD%94%E7%8E%8B)）
 * 七つの大罪 ポケットの中の騎士団（エリザベス）
 * 七つの大罪 真実の冤罪（エリザベス、リズ）
-* グランブルーファンタジー（[ドロシー](https://gbf-wiki.com/index.php?%E3%83%89%E3%83%AD%E3%82%B7%E3%83%BC+%28SR%29)）
+* **グランブルーファンタジー（[ドロシー](https://gbf-wiki.com/index.php?%E3%83%89%E3%83%AD%E3%82%B7%E3%83%BC+%28SR%29)）**
 * **プリンセスコネクト!（出雲宮子）**
 * **チェインクロニクル（[エリザベス](https://www.animatetimes.com/news/details.php?id=1426651286)）**
 * **トワイライトロア（[アビー](https://www.youtube.com/watch?v=-I1aqUNNt7Q&t=26s&ab_channel=%E3%82%B3%E3%83%A9%E3%83%A0%E3%82%B2%E3%83%BC%E3%83%A0)）**
 * **バトルガール ハイスクール（[成海遥香](https://colopl.co.jp/battlegirl-hs/chara/)）**
 * **スクールファンファーレ（[立科弓](https://www.4gamer.net/games/266/G026677/20150327102/))**
 * **ポコロンダンジョンズ（[エリザベス](https://x.com/poco_dandy/status/886873223182389248?s=20)）**
-* 城姫クエスト（今帰仁城）
-* ヴァリアントナイツ（シエル＝ルミナス）
+* **城姫クエスト（[今帰仁城](https://shirohime.jp/character/area1/nakijinjou.html)）**
+* **ヴァリアントナイツ（[シエル＝ルミナス](https://x.com/vkn_official/status/608488631569776640?s=20)**
 * 東京喰種トーキョーグール carnaval∫color（霧嶋董香）
-* メイQノ地下ニ死ス（フレア）
-* DivinaCute（ランスロット）
-* ビーナスイレブンびびっど!（2015年 - 2020年、コロナ、時乃ゆか[252]、水原千鶴[253]）
+* **メイQノ地下ニ死ス（[フレア](https://www.compileheart.com/mei_q/character/flea.php)）**
+* **DivinaCute（[ランスロット](https://twitter.com/divina910/status/664380071650570241)）**
+* **ビーナスイレブンびびっど!（[コロナ](https://venus11.net/#character)、[時乃ゆか](https://venus11.net/#character)）**
 * モンスター娘のいる日常オンライン（ミーア）
-* 嫁コレ（アイラ、アセイラム・ヴァース・アリューシア）
-* クイズRPG 魔法使いと黒猫のウィズ（シャロン・イェルグ）
-* ファンタシースターオンライン2es（2015年 - 2021年、ジェネ[256]、ネメシスデュアル[257]、アーレスバスター[258]、タービュラス[259]）
+* **嫁コレ（[アイラ](https://dengekionline.com/elem/000/001/185/1185399/)、[アセイラム・ヴァース・アリューシア](https://www.animatetimes.com/news/details.php?id=1452837841)）**
+* **クイズRPG 魔法使いと黒猫のウィズ（[シャロン・イェルグ](https://youtu.be/hP4foxbnvQE)）**
+*** ファンタシースターオンライン2es（[ジェネ](https://dengekionline.com/elem/000/001/147/1147898/)）**
 
 
 
@@ -393,13 +393,22 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * ファントム オブ キル（アクア）
 * ポコロンダンジョンズ（光井ほのか）526
 
+2018
+* ファンタシースターオンライン2es（ネメシスデュアル
+
 2019
 グランブルーファンタジー（バイヴカハ〈モリガン〉）0531
 
 
 
 **2020年**
+* ファンタシースターオンライン2es（アーレスバスター）
+* ビーナスイレブンびびっど!（水原千鶴）921
 * ポコロンダンジョンズ（アクア）1026
+
+
+2021年
+* ファンタシースターオンライン2es（タービュラス）
 
 **2022年**
 * 魔法科高校の劣等生 リローデッド・メモリ（光井ほのか）
