@@ -229,6 +229,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 **2024年**
 * **異修羅（[晴天のカーテ](https://x.com/ishura_anime/status/1721829849629934008?s=20)）**
+* **ようこそ実力至上主義の教室へ（[朝比奈なずな](https://x.com/youkosozitsu/status/1733864395971682356?s=20)）**
 * 響け！ユーフォニアム３（久石奏）
 * キミと僕の最後の戦場、あるいは世界が始まる聖戦 season II（アスリーゼ・ルゥ・ネビュリス 9世)
 
