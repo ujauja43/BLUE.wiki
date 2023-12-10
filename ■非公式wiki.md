@@ -185,7 +185,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **ソマリと森の神様（[フェオドラ](https://www.google.com/search?sca_esv=571492166&hl=ja&sxsrf=AM9HkKmiWfN5DS0-TlBcAYW4CI-MSGvk1A:1696649778791&q=%E3%83%95%E3%82%A7%E3%82%AA%E3%83%89%E3%83%A9%E3%80%80%E3%82%BD%E3%83%9E%E3%83%AA%E3%81%A8%E6%A3%AE%E3%81%AE%E7%A5%9E%E6%A7%98&tbm=isch&source=lnms&sa=X&ved=2ahUKEwip2P36gOOBAxVSfN4KHexxCBYQ0pQJegQIChAB&biw=1920&bih=969&dpr=1)）**
 * **乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…（[キース・クラエス〈幼少期〉](https://www.youtube.com/watch?v=60sl9y5NQkc&ab_channel=AsmikAce)）**
 * **天晴爛漫！（[ジン・シャーレン](http://appareranman.com/chara04.html)）**
-* **プリンセスコネクト!Re:Dive（[ミヤコ](https://x.com/priconne_redive/status/891131667540172801?s=20)）**
+* プリンセスコネクト!Re:Dive（[ミヤコ](https://x.com/priconne_redive/status/891131667540172801?s=20)）
 * **彼女、お借りします（[水原千鶴](https://www.youtube.com/watch?v=CWbmkYPxRu8)）**
 * 兄に付ける薬はない！4-快把我哥帯走4- （時秒）
 * 魔法科高校の劣等生 来訪者編（光井ほのか）
@@ -361,21 +361,53 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 魔法科高校の劣等生 LOST ZERO（光井ほのか）
 * **桃色大戦ぱいろん＋/生（[ちまり](https://www.4gamer.net/games/042/G004284/20141008015/)、[空野真央](https://www.onlinegamer.jp/news/201411040013/)）**
 * **ファントム オブ キル（[ティルフィング](https://pk.fg-games.co.jp/character/)）**
-* **乖離性ミリオンアーサー（[卑弥呼](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E5%8D%91%E5%BC%A5%E5%91%BC)、[ケルピー](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%B1%E3%83%AB%E3%83%94%E3%83%BC)）**
+* **乖離性ミリオンアーサー（[卑弥呼](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E5%8D%91%E5%BC%A5%E5%91%BC)、[ケルピー](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%B1%E3%83%AB%E3%83%94%E3%83%BC)）、[シルキー](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%B7%E3%83%AB%E3%82%AD%E3%83%BC)、[コンスタンティン](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%82%B3%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3)）**
 * 魔法科高校の劣等生 Out of Order（光井ほのか）
 
-
-
-
 **2015年**
-* 乖離性ミリオンアーサー（シルキー、コンスタンティン、ヴァレンタイン、エリザベスⅠ、シェリーコート、ダ・ヴィンチ、緑の騎士、グリフレット、サロメ、リヴァイアサン、第六天魔王）
+* 乖離性ミリオンアーサー（[ヴァレンタイン](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3_2016)、[エリザベスⅠ](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%82%A8%E3%83%AA%E3%82%B6%E3%83%99%E3%82%B9%E2%85%A0%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89)、[シェリーコート](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%88)、[ダ・ヴィンチ](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%83%80%E3%83%BB%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%81)、[緑の騎士](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E7%B7%91%E3%81%AE%E9%A8%8E%E5%A3%AB)、[グリフレット](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%B0%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%83%88%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89)、[サロメ](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%82%B5%E3%83%AD%E3%83%A1%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89)、[リヴァイアサン](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%B4%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%B5%E3%83%B3)、[第六天魔王](https://wiki.famitsu.com/kairi/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%B8%80%E8%A6%A7/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E7%AC%AC%E5%85%AD%E5%A4%A9%E9%AD%94%E7%8E%8B)）
+* 七つの大罪 ポケットの中の騎士団（エリザベス）
+* 七つの大罪 真実の冤罪（エリザベス、リズ）
+* グランブルーファンタジー（[ドロシー](https://gbf-wiki.com/index.php?%E3%83%89%E3%83%AD%E3%82%B7%E3%83%BC+%28SR%29)）
+* **プリンセスコネクト!（出雲宮子）**
+* **チェインクロニクル（[エリザベス](https://www.animatetimes.com/news/details.php?id=1426651286)）**
+* **トワイライトロア（[アビー](https://www.youtube.com/watch?v=-I1aqUNNt7Q&t=26s&ab_channel=%E3%82%B3%E3%83%A9%E3%83%A0%E3%82%B2%E3%83%BC%E3%83%A0)）**
+* **バトルガール ハイスクール（[成海遥香](https://colopl.co.jp/battlegirl-hs/chara/)）**
+* **スクールファンファーレ（[立科弓](https://www.4gamer.net/games/266/G026677/20150327102/))**
+* **ポコロンダンジョンズ（[エリザベス](https://x.com/poco_dandy/status/886873223182389248?s=20)）**
+* 城姫クエスト（今帰仁城）
+* ヴァリアントナイツ（シエル＝ルミナス）
+* 東京喰種トーキョーグール carnaval∫color（霧嶋董香）
+* メイQノ地下ニ死ス（フレア）
+* DivinaCute（ランスロット）
+* ビーナスイレブンびびっど!（2015年 - 2020年、コロナ、時乃ゆか[252]、水原千鶴[253]）
+* モンスター娘のいる日常オンライン（ミーア）
+* 嫁コレ（アイラ、アセイラム・ヴァース・アリューシア）
+* クイズRPG 魔法使いと黒猫のウィズ（シャロン・イェルグ）
+* ファンタシースターオンライン2es（2015年 - 2021年、ジェネ[256]、ネメシスデュアル[257]、アーレスバスター[258]、タービュラス[259]）
+
+
 
 
 **2017年**
 * ファントム オブ キル（アクア）
+* ポコロンダンジョンズ（光井ほのか）526
+
+2019
+グランブルーファンタジー（バイヴカハ〈モリガン〉）0531
+
+
+
+**2020年**
+* ポコロンダンジョンズ（アクア）1026
 
 **2022年**
 * 魔法科高校の劣等生 リローデッド・メモリ（光井ほのか）
+
+
+**2023年**
+グランブルーファンタジー（フィルレイン）101
+
 
 
 ### ドラマCD
