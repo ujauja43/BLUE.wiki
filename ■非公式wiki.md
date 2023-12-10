@@ -386,6 +386,26 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **クイズRPG 魔法使いと黒猫のウィズ（[シャロン・イェルグ](https://youtu.be/hP4foxbnvQE)）**
 * **ファンタシースターオンライン2es（[ジェネ](https://dengekionline.com/elem/000/001/147/1147898/)）**
 
+**2016年**
+* **アリスオーダー（[竜胆真夏](https://twitter.com/aliceorder_pr/status/666993257264484352)、[村雨しずく](https://wiki.famitsu.com/aliceorder/%E6%9D%91%E9%9B%A8%E3%81%97%E3%81%9A%E3%81%8F)）**
+* ディバインゲート（ユカリ）
+* **ファンタジーアース ゼロ（元気な少女Ⅲ）**
+* **デジモンワールド -next 0rder-（[ルーシュ](https://www.youtube.com/watch?v=3qNom9Iv1LU&ab_channel=BandaiNamcoEntertainment)）**
+* **誰ガ為のアルケミスト（[ティルフィング](https://x.com/fgg_tagatame/status/938652538445873153?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
+* パンチライン（成木野みかたん、ユミ）
+* パンチラインVRミュージアム（成木野みかたん）
+* **ドラゴンズドグマ オンライン（[セシリー](https://x.com/DDO_official_JP/status/731408978413035520?s=20)）**
+* **ドールズフロントライン（[56式自動歩槍](https://youtube.com/shorts/jtSf6Cuz8wg?feature=share)、[ブレン](https://gamewith.jp/dollsfrontline/article/show/227923)、[アストラ](https://gamewith.jp/dollsfrontline/article/show/115555)）**
+* **大攻城！三国x戦国クロスバトル ([黒田官兵衛](https://x.com/SSCrossBattle/status/746180564382679042?s=20)、[周瑜](http://www.gae.co.jp/wp/wp-content/uploads/2016/06/3231f437a9a179c211cf15b4f5776b541.jpg))**
+* **世界樹の迷宮V 長き神話の果て（[ソロル](https://x.com/SQ_kouhou/status/744714799947251712?s=20)）**
+* スクールガールストライカーズ （[タチアナ・アレクサンドロヴナ・クロフスカヤ](http://schoolgirlstrikers.jp/member/tanya.html)）
+* プラスティック・メモリーズ（アイラ）
+* **オルタンシア・サーガ -蒼の騎士団-（[エリザベス](https://app.famitsu.com/20161005_853958/)）**
+* アイドル事変（[西園寺エレノアール](http://idoljihen.jp/character/saionji-eleanor/)）
+* ワールド オブ ファイナルファンタジー（[レェン](https://www.youtube.com/watch?v=WO9Wnut0BRY)）
+* ぐるぐる召喚マジカルギア（[ヴィオレ](https://prtimes.jp/i/8134/86/resize/d8134-86-401723-3.jpg)）
+* #コンパス 【戦闘摂理解析システム】（[ジャンヌ ダルク](https://www.youtube.com/watch?v=QIf1xBTb6hM&ab_channel=%23%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E6%88%A6%E9%97%98%E6%91%82%E7%90%86%E8%A7%A3%E6%9E%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）
+
 
 
 
@@ -398,7 +418,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 2019
 グランブルーファンタジー（バイヴカハ〈モリガン〉）0531
-
+* 誰ガ為のアルケミスト（[エリザベス](https://al.fg-games.co.jp/news/31603/)）1031
 
 
 **2020年**
