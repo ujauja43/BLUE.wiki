@@ -409,22 +409,24 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 **2017年**
 * デジモンワールド -next 0rder- INTERNATIONAL EDITION（ルーシュ）
-* 東京喰種トーキョーグール：re invoke（霧嶋董香）
+* ファントム オブ キル（[アクア](http://lp-pk.fg-games.co.jp/knsb/)）
 * **デスティニーオブクラウン（[アーリン](https://dengekionline.com/elem/000/001/504/1504423/)）**
 * **黒騎士と白の魔王（[アテナ](https://x.com/kurokishi_jp/status/1087566722146590722?s=20)）**
 * **戦艦少女R（[ウィチタ](https://wikiwiki.jp/senkan-girl/No39%20%E3%82%A6%E3%82%A3%E3%83%81%E3%82%BF)、[シリアス](https://wikiwiki.jp/senkan-girl/No50%20%E3%82%B7%E3%83%AA%E3%82%A2%E3%82%B9)、[プリンツ・オイゲン](https://wikiwiki.jp/senkan-girl/No50%20%E3%82%B7%E3%83%AA%E3%82%A2%E3%82%B9)）**
+* ポコロンダンジョンズ（[光井ほのか](https://x.com/poco_dandy/status/866971337129984000?s=20)）
 * アイドルマスター ミリオンライブ！ シアターデイズ（北沢志保）
+* 東京喰種トーキョーグール：re invoke（霧嶋董香）
 * **逆転オセロニア（[ロスカ](https://www.appbank.net/2017/08/01/iphone-application/1386372.php)）**
 * **マギアレコード 魔法少女まどか☆マギカ外伝（[七海やちよ](https://x.com/magireco/status/1692084181818544288?s=20)）**
 * この素晴らしい世界に祝福を！ -この欲深いゲームに審判を！-（アクア）
-* アズールレーン（イラストリアス）
-* モンスターストライク（2017年 - 2018年、エリザベス[297]、小野小町[298]）
-* 戦国アスカZERO（2017年 - 2021年、法然[299]、アクア[300]、河上彦斎[301]、光源氏[302]、満天姫[303]）
-* 学園戦姫プラネットウォーズ（咲夜[304]）
-* アサシン クリード オリジンズ（クレオパトラ[305]）
-* アンジュ・ヴィエルジュ 〜ガールズバトル〜（アクア[306]）
-* セブンズストーリー（2017年 - 2019年、アンジェリカ[307]、シェンマ[308]、エリザベス[309]）
-* クリスタル オブ リユニオン（2017年 - 2021年、エリザベス[310]、ティルフィング[311]、アクア[312]）
+* **アズールレーン（[イラストリアス](https://twitter.com/azurlane_staff/status/899925724945039367)）**
+* **モンスターストライク（[エリザベス](https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/237743)）**
+* **戦国アスカZERO（[法然](https://www.youtube.com/watch?v=Gjfm3-rn9FQ&feature=youtu.be)）**
+* **学園戦姫プラネットウォーズ（[咲夜](https://youtu.be/SwUSynat0lI)）**
+* **アサシン クリード オリジンズ（[クレオパトラ](https://www.youtube.com/watch?v=fijjBQ77yYI)）**
+* **アンジュ・ヴィエルジュ 〜ガールズバトル〜（[アクア](https://game.boom-app.com/entry/ange-vierge-news20171108)）**
+* **セブンズストーリー（[アンジェリカ](https://twitter.com/sevens_story/status/935848868587040768?s=20)）**
+* クリスタル オブ リユニオン（エリザベス[310]、ティルフィング[311]、アクア[312]）
 * ミリオンアーサー アルカナブラッド（特異型スノーホワイト[313]）
 * 御城プロジェクト:RE〜CASTLE DEFENSE〜（2017年 - 2023年、シャンボール城[314]、シュヴェリーン城[315]）
 
@@ -435,16 +437,22 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 
 
-* ファントム オブ キル（アクア）
-* ポコロンダンジョンズ（光井ほのか）526
+
+
 
 2018
 * ファンタシースターオンライン2es（ネメシスデュアル
-* アズールレーン（ル・トリオンファン）726
+* セブンズストーリー（[シェンマ](https://twitter.com/sevens_story/status/990833581910994944?s=20)）502
+* クリスタル オブ リユニオン（ティルフィング）
+* アズールレーン（[ル・トリオンファン](https://twitter.com/azurlane_staff/status/1021582231385427973)）726
+* モンスターストライク（[小野小町](https://www.youtube.com/watch?v=S0qXLzAEZNk)）1013
+* 戦国アスカZERO（[アクア](https://twitter.com/zeroasuka/status/1068718885577216001)）
 
 2019
+* セブンズストーリー（[エリザベス](https://twitter.com/sevens_story/status/1085008700144635905)）115
 グランブルーファンタジー（バイヴカハ〈モリガン〉）0531
 アズールレーン クロスウェーブ（イラストリアス）829
+* 戦国アスカZERO（[河上彦斎](https://twitter.com/zeroasuka/status/1168835250249535488?s=20)、[光源氏](https://twitter.com/zeroasuka/status/1300720605340205058)）901
 * 誰ガ為のアルケミスト（[エリザベス](https://al.fg-games.co.jp/news/31603/)）1031
 
 
@@ -456,6 +464,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 2021年
 * ファンタシースターオンライン2es（タービュラス）
+* 戦国アスカZERO（[満天姫](https://twitter.com/zeroasuka/status/1456909258189013000)）113
 
 **2022年**
 * 魔法科高校の劣等生 リローデッド・メモリ（光井ほのか）
