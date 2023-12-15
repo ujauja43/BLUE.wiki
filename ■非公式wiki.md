@@ -426,9 +426,9 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **アサシン クリード オリジンズ（[クレオパトラ](https://www.youtube.com/watch?v=fijjBQ77yYI)）**
 * **アンジュ・ヴィエルジュ 〜ガールズバトル〜（[アクア](https://game.boom-app.com/entry/ange-vierge-news20171108)）**
 * **セブンズストーリー（[アンジェリカ](https://twitter.com/sevens_story/status/935848868587040768?s=20)）**
-* クリスタル オブ リユニオン（エリザベス[310]、ティルフィング[311]、アクア[312]）
-* ミリオンアーサー アルカナブラッド（特異型スノーホワイト[313]）
-* 御城プロジェクト:RE〜CASTLE DEFENSE〜（2017年 - 2023年、シャンボール城[314]、シュヴェリーン城[315]）
+* **クリスタル オブ リユニオン（[エリザベス](https://x.com/cmcryuni/status/936769814588112896?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
+* ミリオンアーサー アルカナブラッド（特異型スノーホワイト）
+* **御城プロジェクト:RE〜CASTLE DEFENSE〜（[シャンボール城](https://twitter.com/ShiroPro_STAFF/status/940477300285378560)）**
 
 
 
@@ -443,7 +443,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 2018
 * ファンタシースターオンライン2es（ネメシスデュアル
 * セブンズストーリー（[シェンマ](https://twitter.com/sevens_story/status/990833581910994944?s=20)）502
-* クリスタル オブ リユニオン（ティルフィング）
+* クリスタル オブ リユニオン（[ティルフィング](https://x.com/cmcryuni/status/998692413387386881?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）
 * アズールレーン（[ル・トリオンファン](https://twitter.com/azurlane_staff/status/1021582231385427973)）726
 * モンスターストライク（[小野小町](https://www.youtube.com/watch?v=S0qXLzAEZNk)）1013
 * 戦国アスカZERO（[アクア](https://twitter.com/zeroasuka/status/1068718885577216001)）
@@ -458,12 +458,14 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 **2020年**
 * ファンタシースターオンライン2es（アーレスバスター）
+* 御城プロジェクト～CASTLE DEFENSE～（[モースハム城](https://twitter.com/ShiroPro_STAFF/status/1298153909077151744)）
 * ビーナスイレブンびびっど!（水原千鶴）921
 * ポコロンダンジョンズ（アクア）1026
 
 
 2021年
 * ファンタシースターオンライン2es（タービュラス）
+* クリスタル オブ リユニオン（[アクア](https://x.com/cmcryuni/status/1426415788613853185?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）
 * 戦国アスカZERO（[満天姫](https://twitter.com/zeroasuka/status/1456909258189013000)）113
 
 **2022年**
@@ -471,6 +473,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 
 **2023年**
+* 御城プロジェクト～CASTLE DEFENSE～（[シュヴェリーン城](https://x.com/ShiroPro_STAFF/status/1635537088606265346?s=20)）
 グランブルーファンタジー（フィルレイン）101
 
 
