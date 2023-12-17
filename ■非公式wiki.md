@@ -402,10 +402,10 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * スクールガールストライカーズ （[タチアナ・アレクサンドロヴナ・クロフスカヤ](http://schoolgirlstrikers.jp/member/tanya.html)）
 * プラスティック・メモリーズ（アイラ）
 * **オルタンシア・サーガ -蒼の騎士団-（[エリザベス](https://app.famitsu.com/20161005_853958/)）**
-* アイドル事変（[西園寺エレノアール](http://idoljihen.jp/character/saionji-eleanor/)）
-* ワールド オブ ファイナルファンタジー（[レェン](https://www.youtube.com/watch?v=WO9Wnut0BRY)）
-* ぐるぐる召喚マジカルギア（[ヴィオレ](https://prtimes.jp/i/8134/86/resize/d8134-86-401723-3.jpg)）
-* #コンパス 【戦闘摂理解析システム】（[ジャンヌ ダルク](https://www.youtube.com/watch?v=QIf1xBTb6hM&ab_channel=%23%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E6%88%A6%E9%97%98%E6%91%82%E7%90%86%E8%A7%A3%E6%9E%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）
+* **アイドル事変（[西園寺エレノアール](http://idoljihen.jp/character/saionji-eleanor/)）**
+* **ワールド オブ ファイナルファンタジー（[レェン](https://www.youtube.com/watch?v=WO9Wnut0BRY)）**
+* **ぐるぐる召喚マジカルギア（[ヴィオレ](https://prtimes.jp/i/8134/86/resize/d8134-86-401723-3.jpg)）**
+* **#コンパス 【戦闘摂理解析システム】（[ジャンヌ ダルク](https://www.youtube.com/watch?v=QIf1xBTb6hM&ab_channel=%23%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E6%88%A6%E9%97%98%E6%91%82%E7%90%86%E8%A7%A3%E6%9E%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)）**
 
 **2017年**
 * デジモンワールド -next 0rder- INTERNATIONAL EDITION（ルーシュ）
@@ -430,6 +430,41 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * ミリオンアーサー アルカナブラッド（特異型スノーホワイト）
 * **御城プロジェクト:RE〜CASTLE DEFENSE〜（[シャンボール城](https://twitter.com/ShiroPro_STAFF/status/940477300285378560)）**
 
+**2018年**
+* **World of Warships（[知名もえか](https://www.4gamer.net/games/138/G013889/20180119037/)）**
+* **D×2 真・女神転生 リベレーション（[龍造寺梨花 / テンプラドラゴン](https://d2-megaten-l.sega.jp/character.html)）**
+* 七つの大罪 ブリタニアの旅人（エリザベス）
+* **白猫プロジェクト（[シエラ・スキルニルグ](https://youtu.be/TmVndgAi62k)、[エリザベス](https://colopl.co.jp/news/pressrelease/2018051401.php)）**
+* プリンセスコネクト！Re:Dive（ミヤコ / 出雲宮子）
+* ファンタシースターオンライン2es（[ネメシスデュアル](https://pso2.jp/es/players/news/?id=4666&page=23)）
+* **ドラゴンクエスト ライバルズ（セーニャ）**
+* **戦国 ASURA（[お市](https://www.4gamer.net/games/391/G039179/20180209001/)）**
+* **暁のエピカ -Union Brave-（[エレナ](https://dengekionline.com/elem/000/001/678/1678074/)）**
+* **Shadowverse（[銀氷のドラゴニュート・フィルレイン](https://x.com/shadowverse_jp/status/1106880427837407232?s=20)、[狭間の悪魔](https://shadowverse.gamewith.jp/article/show/95267)）**
+* **スマッシュ&マジック（[エリザベス](https://twitter.com/smashmagic_info/status/1012123554010357760)）**
+* **グリモア〜私立グリモワール魔法学園〜（[アクア](https://www.4gamer.net/games/248/G024836/20180410025/))**
+* **Sdorica -sunset-（[アンジェリア](https://twitter.com/sdorica_rayark/status/1226475836183851008)）**
+* **レイヤードストーリーズ ゼロ（[メトーデ](https://x.com/projectlayered/status/987179802124677120?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
+* **白猫テニス（エリザベス、[アクア](https://twitter.com/wcat_project/status/1329680878667231232?s=20)）**
+* 交響性ミリオンアーサー（スノーホワイト）
+* **アビス・ホライズン（[雪風](https://x.com/abyss_horizon/status/977744359796850689?s=20)、[加賀](https://x.com/abyss_horizon/status/1253522412462682112?s=20)）**
+* **機動戦隊アイアンサーガ（[ハヤ](https://twitter.com/ironsaga_staff/status/1018042414873874433)、[ナディア](https://x.com/ironsaga_staff/status/1017680026916085760?s=20)）**
+* **Fate/Grand Order（[ワルキューレ・スルーズ](https://x.com/fgoproject/status/1557562697545580547?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
+* **P.E.T.S.アカデミア（[赤羽朱鳳](https://twitter.com/petsacademia/status/1031430603013410816)、[橋本響](https://twitter.com/petsacademia/status/1037896363114024960)）**
+* **サファイア・スフィア（[ミコト](https://x.com/safasufi_jp/status/1009313320208252928?s=20)）**
+* **フリージング エクステンション（[ラナ・リンチェン](https://prtimes.jp/main/html/rd/p/000001174.000003670.html)）**
+* **クラッシュフィーバー（[アクア](https://gamebiz.jp/news/218993)）**
+* ディシディア ファイナルファンタジー オペラオムニア（レェン）
+* ブレイドスマッシュ（[真音](https://gu3.co.jp/files/uploads/2018/10/10/960x500__181010.png)）
+* ブラウンダスト（[エリザベス](https://prtimes.jp/main/html/rd/p/000000107.000010988.html)）
+* ゲシュタルト・オーディン（[団長アーサー](https://x.com/GESTALT_ODIN_PR/status/1047360802628358144?s=20)）
+* デスティニーチャイルド（[バートリー](https://www.youtube.com/watch?v=aVTp0mArC50&feature=youtu.be&ab_channel=%E3%83%87%E3%82%B9%E3%83%86%E3%82%A3%E3%83%8B%E3%83%BC%E3%83%81%E3%83%A3%E3%82%A4%E3%83%AB%E3%83%89%E3%80%90%E5%85%AC%E5%BC%8F%E3%80%91)）
+* ドラガリアロスト（[ルイーゼ](https://x.com/dragalialost/status/1062953460889309195?s=20)）
+* 叛逆性ミリオンアーサー（団長アーサー）
+* ファイアーエムブレム ヒーローズ（2018年 - 2023年、エイル[357]、ドロシー[358]）
+* デート・ア・ライブ 約戦：精霊再臨（万由里[359]）
+* 一零プロジェクト（ニーヤ[360]、ミフィス[361]）
+* イドラ ファンタシースターサーガ（メリッサ[362]、ジェネ[363]）
 
 
 
@@ -440,8 +475,6 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 
 
 
-2018
-* ファンタシースターオンライン2es（ネメシスデュアル
 * セブンズストーリー（[シェンマ](https://twitter.com/sevens_story/status/990833581910994944?s=20)）502
 * クリスタル オブ リユニオン（[ティルフィング](https://x.com/cmcryuni/status/998692413387386881?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）
 * アズールレーン（[ル・トリオンファン](https://twitter.com/azurlane_staff/status/1021582231385427973)）726
@@ -453,6 +486,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 グランブルーファンタジー（バイヴカハ〈モリガン〉）0531
 アズールレーン クロスウェーブ（イラストリアス）829
 * 戦国アスカZERO（[河上彦斎](https://twitter.com/zeroasuka/status/1168835250249535488?s=20)、[光源氏](https://twitter.com/zeroasuka/status/1300720605340205058)）901
+* Shadowverse（[ネクログループ・ルベル](https://shadowverse-portal.com/card/114541010?lang=ja)、[エレメントシャーマン・ライリー](https://shadowverse-portal.com/card/114331010?lang=ja)、[バレッジスマッシャー](https://shadowverse-portal.com/card/115821010?lang=ja)、[プリンゴースト・ミヤコ](https://www.youtube.com/watch?v=NavO0IFnHWo&pp=ygUn44Of44Ok44Kz44CA44OX44Oq44Oz44K744K544Kz44ON44Kv44OI)）
 * 誰ガ為のアルケミスト（[エリザベス](https://al.fg-games.co.jp/news/31603/)）1031
 
 
@@ -461,16 +495,19 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * 御城プロジェクト～CASTLE DEFENSE～（[モースハム城](https://twitter.com/ShiroPro_STAFF/status/1298153909077151744)）
 * ビーナスイレブンびびっど!（水原千鶴）921
 * ポコロンダンジョンズ（アクア）1026
+* 白猫プロジェクト（[アクア](https://x.com/wcat_project/status/1330405656021458945?s=20)）1127
 
 
 2021年
 * ファンタシースターオンライン2es（タービュラス）
 * クリスタル オブ リユニオン（[アクア](https://x.com/cmcryuni/status/1426415788613853185?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）
 * 戦国アスカZERO（[満天姫](https://twitter.com/zeroasuka/status/1456909258189013000)）113
+* D×2 真・女神転生 リベレーション（[エリザべス](https://app.famitsu.com/20211207_1880571/)）1209
+
 
 **2022年**
 * 魔法科高校の劣等生 リローデッド・メモリ（光井ほのか）
-
+* Fate/Grand Order（[ワルキューレ・リンド](https://www.google.com/search?q=FGO%E3%80%80%E3%83%AA%E3%83%B3%E3%83%89&sca_esv=571500735&hl=ja&tbm=isch&source=lnms&sa=X&ved=2ahUKEwi1qv6mleOBAxVndfUHHdkiB8AQ_AUoAXoECAIQAw&biw=1920&bih=969&dpr=1)）816
 
 **2023年**
 * 御城プロジェクト～CASTLE DEFENSE～（[シュヴェリーン城](https://x.com/ShiroPro_STAFF/status/1635537088606265346?s=20)）
