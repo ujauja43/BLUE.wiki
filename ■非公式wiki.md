@@ -433,6 +433,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 **2018年**
 * **World of Warships（[知名もえか](https://www.4gamer.net/games/138/G013889/20180119037/)）**
 * **D×2 真・女神転生 リベレーション（[龍造寺梨花 / テンプラドラゴン](https://d2-megaten-l.sega.jp/character.html)）**
+* 逆転オセロニア（[エリザべス](https://twitter.com/othellonia_info/status/1737050387772055671?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）
 * 七つの大罪 ブリタニアの旅人（エリザベス）
 * **白猫プロジェクト（[シエラ・スキルニルグ](https://youtu.be/TmVndgAi62k)、[エリザベス](https://colopl.co.jp/news/pressrelease/2018051401.php)）**
 * プリンセスコネクト！Re:Dive（ミヤコ / 出雲宮子）
