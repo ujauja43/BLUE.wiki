@@ -433,11 +433,13 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 **2018年**
 * **World of Warships（[知名もえか](https://www.4gamer.net/games/138/G013889/20180119037/)）**
 * **D×2 真・女神転生 リベレーション（[龍造寺梨花 / テンプラドラゴン](https://d2-megaten-l.sega.jp/character.html)）**
+* アズールレーン（[ル・トリオンファン](https://twitter.com/azurlane_staff/status/1021582231385427973)）
 * 逆転オセロニア（[エリザべス](https://twitter.com/othellonia_info/status/1737050387772055671?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）
 * 七つの大罪 ブリタニアの旅人（エリザベス）
 * **白猫プロジェクト（[シエラ・スキルニルグ](https://youtu.be/TmVndgAi62k)、[エリザベス](https://colopl.co.jp/news/pressrelease/2018051401.php)）**
 * プリンセスコネクト！Re:Dive（ミヤコ / 出雲宮子）
 * ファンタシースターオンライン2es（[ネメシスデュアル](https://pso2.jp/es/players/news/?id=4666&page=23)）
+* 叛逆性ミリオンアーサー（団長アーサー）
 * **ドラゴンクエスト ライバルズ（セーニャ）**
 * **戦国 ASURA（[お市](https://www.4gamer.net/games/391/G039179/20180209001/)）**
 * **暁のエピカ -Union Brave-（[エレナ](https://dengekionline.com/elem/000/001/678/1678074/)）**
@@ -446,6 +448,8 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **グリモア〜私立グリモワール魔法学園〜（[アクア](https://www.4gamer.net/games/248/G024836/20180410025/))**
 * **Sdorica -sunset-（[アンジェリア](https://twitter.com/sdorica_rayark/status/1226475836183851008)）**
 * **レイヤードストーリーズ ゼロ（[メトーデ](https://x.com/projectlayered/status/987179802124677120?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）**
+* セブンズストーリー（[シェンマ](https://twitter.com/sevens_story/status/990833581910994944?s=20)）
+* クリスタル オブ リユニオン（[ティルフィング](https://x.com/cmcryuni/status/998692413387386881?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）
 * **白猫テニス（エリザベス、[アクア](https://twitter.com/wcat_project/status/1329680878667231232?s=20)）**
 * 交響性ミリオンアーサー（スノーホワイト）
 * **アビス・ホライズン（[雪風](https://x.com/abyss_horizon/status/977744359796850689?s=20)、[加賀](https://x.com/abyss_horizon/status/1253522412462682112?s=20)）**
@@ -457,33 +461,24 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **クラッシュフィーバー（[アクア](https://gamebiz.jp/news/218993)）**
 * ディシディア ファイナルファンタジー オペラオムニア（レェン）
 * ブレイドスマッシュ（[真音](https://gu3.co.jp/files/uploads/2018/10/10/960x500__181010.png)）
+* モンスターストライク（[小野小町](https://www.youtube.com/watch?v=S0qXLzAEZNk)）
 * ブラウンダスト（[エリザベス](https://prtimes.jp/main/html/rd/p/000000107.000010988.html)）
 * ゲシュタルト・オーディン（[団長アーサー](https://x.com/GESTALT_ODIN_PR/status/1047360802628358144?s=20)）
 * デスティニーチャイルド（[バートリー](https://www.youtube.com/watch?v=aVTp0mArC50&feature=youtu.be&ab_channel=%E3%83%87%E3%82%B9%E3%83%86%E3%82%A3%E3%83%8B%E3%83%BC%E3%83%81%E3%83%A3%E3%82%A4%E3%83%AB%E3%83%89%E3%80%90%E5%85%AC%E5%BC%8F%E3%80%91)）
-* ドラガリアロスト（[ルイーゼ](https://x.com/dragalialost/status/1062953460889309195?s=20)）
-* 叛逆性ミリオンアーサー（団長アーサー）
-* ファイアーエムブレム ヒーローズ（2018年 - 2023年、エイル[357]、ドロシー[358]）
-* デート・ア・ライブ 約戦：精霊再臨（万由里[359]）
-* 一零プロジェクト（ニーヤ[360]、ミフィス[361]）
-* イドラ ファンタシースターサーガ（メリッサ[362]、ジェネ[363]）
-
-
-
-
-
-
-
-
-
-
-* セブンズストーリー（[シェンマ](https://twitter.com/sevens_story/status/990833581910994944?s=20)）502
-* クリスタル オブ リユニオン（[ティルフィング](https://x.com/cmcryuni/status/998692413387386881?s=46&t=sNMTa1vC1kTJt8s185rBiQ)）
-* アズールレーン（[ル・トリオンファン](https://twitter.com/azurlane_staff/status/1021582231385427973)）726
-* モンスターストライク（[小野小町](https://www.youtube.com/watch?v=S0qXLzAEZNk)）1013
+* **ドラガリアロスト（[ルイーゼ](https://x.com/dragalialost/status/1062953460889309195?s=20)）**
 * 戦国アスカZERO（[アクア](https://twitter.com/zeroasuka/status/1068718885577216001)）
+* **ファイアーエムブレム ヒーローズ（[エイル](https://x.com/FE_Heroes_JP/status/1581480055825264640?s=20)）**
+* デート・ア・ライブ 約戦：精霊再臨（万由里）
+* **一零プロジェクト（[ニーヤ](https://x.com/ICHIZEROTOISSHO/status/1095193102745141248?s=20)、[ミフィス](https://twitter.com/ICHIZEROTOISSHO/status/1095266175271940097)）**
+* イドラ ファンタシースターサーガ（[メリッサ](https://www.4gamer.net/games/427/G042742/20181217056/)）
+
+**【工事中】**
+
+
 
 2019
 * セブンズストーリー（[エリザベス](https://twitter.com/sevens_story/status/1085008700144635905)）115
+* イドラ ファンタシースターサーガ（[ジェネ](https://www.4gamer.net/games/427/G042742/20190329070/)）0401
 グランブルーファンタジー（バイヴカハ〈モリガン〉）0531
 アズールレーン クロスウェーブ（イラストリアス）829
 * 戦国アスカZERO（[河上彦斎](https://twitter.com/zeroasuka/status/1168835250249535488?s=20)、[光源氏](https://twitter.com/zeroasuka/status/1300720605340205058)）901
@@ -511,6 +506,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * Fate/Grand Order（[ワルキューレ・リンド](https://www.google.com/search?q=FGO%E3%80%80%E3%83%AA%E3%83%B3%E3%83%89&sca_esv=571500735&hl=ja&tbm=isch&source=lnms&sa=X&ved=2ahUKEwi1qv6mleOBAxVndfUHHdkiB8AQ_AUoAXoECAIQAw&biw=1920&bih=969&dpr=1)）816
 
 **2023年**
+* ファイアーエムブレム ヒーローズ（[ドロシー](https://twitter.com/FE_Heroes_JP/status/1666642201974296576)）0609
 * 御城プロジェクト～CASTLE DEFENSE～（[シュヴェリーン城](https://x.com/ShiroPro_STAFF/status/1635537088606265346?s=20)）
 グランブルーファンタジー（フィルレイン）101
 
