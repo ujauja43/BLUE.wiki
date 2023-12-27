@@ -472,7 +472,7 @@ https://ja.wikipedia.org/w/index.php?title=%E9%9B%A8%E5%AE%AE%E5%A4%A9&oldid=967
 * **一零プロジェクト（[ニーヤ](https://x.com/ICHIZEROTOISSHO/status/1095193102745141248?s=20)、[ミフィス](https://twitter.com/ICHIZEROTOISSHO/status/1095266175271940097)）**
 * イドラ ファンタシースターサーガ（[メリッサ](https://www.4gamer.net/games/427/G042742/20181217056/)）
 
-**【工事中】**
+**【↓↓工事中↓↓】**
 
 
 
